@@ -1,0 +1,3124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>India & Telangana Holiday Calendar 2025–2027</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* ============================================================
+   CSS VARIABLES & RESET
+   ============================================================ */
+:root {
+  --bg: #f5f4f0;
+  --surface: #ffffff;
+  --surface2: #f0ede8;
+  --border: #e2ddd8;
+  --text: #1a1714;
+  --text2: #6b6560;
+  --text3: #9c9590;
+  --accent: #c84b31;
+  --accent2: #e8a020;
+  --green: #2d7a4f;
+  --blue: #2c5f8a;
+  --purple: #6b3fa0;
+  --orange: #d4610a;
+  --red: #c84b31;
+  --shadow: 0 1px 3px rgba(0,0,0,.06), 0 4px 12px rgba(0,0,0,.04);
+  --shadow-md: 0 4px 20px rgba(0,0,0,.08);
+  --radius: 10px;
+  --radius-sm: 6px;
+  --font: 'DM Sans', sans-serif;
+  --font-display: 'Playfair Display', serif;
+  --font-mono: 'DM Mono', monospace;
+  --transition: all .18s ease;
+}
+[data-theme="dark"] {
+  --bg: #111210;
+  --surface: #1c1b18;
+  --surface2: #242320;
+  --border: #2e2c28;
+  --text: #f0ede8;
+  --text2: #a09a94;
+  --text3: #6b6560;
+  --shadow: 0 1px 3px rgba(0,0,0,.3), 0 4px 12px rgba(0,0,0,.2);
+  --shadow-md: 0 4px 20px rgba(0,0,0,.4);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 100vh;
+  transition: background .3s, color .3s;
+}
+button { font-family: var(--font); cursor: pointer; border: none; background: none; }
+input, select, textarea { font-family: var(--font); }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ============================================================
+   LAYOUT
+   ============================================================ */
+#app { display: flex; min-height: 100vh; }
+
+/* SIDEBAR */
+#sidebar {
+  width: 220px;
+  min-width: 220px;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  transition: var(--transition);
+  z-index: 100;
+}
+.sidebar-logo {
+  padding: 22px 20px 16px;
+  border-bottom: 1px solid var(--border);
+}
+.sidebar-logo h1 {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+  line-height: 1.3;
+}
+.sidebar-logo span {
+  font-family: var(--font);
+  font-size: 11px;
+  color: var(--text3);
+  font-weight: 400;
+  display: block;
+  margin-top: 2px;
+}
+.sidebar-section { padding: 8px 0; }
+.sidebar-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--text3);
+  padding: 6px 20px 4px;
+}
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 20px;
+  font-size: 13px;
+  color: var(--text2);
+  cursor: pointer;
+  border-radius: 0;
+  transition: var(--transition);
+  position: relative;
+}
+.nav-item:hover { color: var(--text); background: var(--surface2); }
+.nav-item.active {
+  color: var(--accent);
+  background: rgba(200, 75, 49, .06);
+  font-weight: 500;
+}
+.nav-item.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 4px; bottom: 4px;
+  width: 3px;
+  background: var(--accent);
+  border-radius: 0 2px 2px 0;
+}
+.nav-item i { width: 16px; font-size: 13px; opacity: .7; }
+.sidebar-bottom {
+  margin-top: auto;
+  padding: 16px 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.theme-toggle {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  color: var(--text2);
+  font-size: 13px;
+  transition: var(--transition);
+}
+.theme-toggle:hover { background: var(--border); color: var(--text); }
+.admin-btn {
+  flex: 1;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 12px;
+  font-size: 12px;
+  color: var(--text2);
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex; align-items: center; gap: 6px;
+}
+.admin-btn:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+.admin-btn.logged-in { color: var(--green); border-color: var(--green); }
+
+/* MAIN */
+#main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0;
+}
+.page { display: none; }
+.page.active { display: block; }
+
+/* TOP BAR */
+.topbar {
+  position: sticky; top: 0;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 28px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  z-index: 50;
+}
+.topbar-title {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 500;
+  flex: 1;
+}
+.search-wrap {
+  position: relative;
+  flex: 1;
+  max-width: 360px;
+}
+.search-wrap i {
+  position: absolute; left: 10px; top: 50%; transform: translateY(-50%);
+  color: var(--text3); font-size: 13px;
+}
+.search-wrap input {
+  width: 100%;
+  padding: 8px 12px 8px 32px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface2);
+  color: var(--text);
+  font-size: 13px;
+  outline: none;
+  transition: var(--transition);
+}
+.search-wrap input:focus { border-color: var(--accent); background: var(--surface); }
+#searchResults {
+  position: absolute; top: 100%; left: 0; right: 0; margin-top: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  max-height: 320px; overflow-y: auto;
+  z-index: 200;
+  display: none;
+}
+.search-result-item {
+  padding: 10px 14px;
+  cursor: pointer;
+  border-bottom: 1px solid var(--border);
+  transition: var(--transition);
+  display: flex; gap: 10px; align-items: center;
+}
+.search-result-item:last-child { border-bottom: none; }
+.search-result-item:hover { background: var(--surface2); }
+.sri-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.sri-info .sri-name { font-size: 13px; font-weight: 500; }
+.sri-info .sri-meta { font-size: 11px; color: var(--text3); }
+.clock {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text3);
+  white-space: nowrap;
+}
+
+/* ============================================================
+   DASHBOARD PAGE
+   ============================================================ */
+.page-content { padding: 28px; }
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+.stat-card:hover { box-shadow: var(--shadow-md); transform: translateY(-1px); }
+.stat-card-top {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 12px;
+}
+.stat-icon {
+  width: 36px; height: 36px;
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px;
+}
+.stat-icon.red { background: rgba(200,75,49,.1); color: var(--red); }
+.stat-icon.orange { background: rgba(212,97,10,.1); color: var(--orange); }
+.stat-icon.green { background: rgba(45,122,79,.1); color: var(--green); }
+.stat-icon.blue { background: rgba(44,95,138,.1); color: var(--blue); }
+.stat-icon.purple { background: rgba(107,63,160,.1); color: var(--purple); }
+.stat-badge {
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 100px;
+  font-weight: 500;
+}
+.stat-badge.up { background: rgba(45,122,79,.1); color: var(--green); }
+.stat-num {
+  font-size: 28px;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  color: var(--text);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.stat-label { font-size: 12px; color: var(--text2); }
+
+/* TWO-COL LAYOUT */
+.two-col { display: grid; grid-template-columns: 1fr 320px; gap: 20px; }
+@media(max-width:900px) { .two-col { grid-template-columns: 1fr; } }
+
+/* SECTION CARD */
+.section-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.section-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.section-header h3 {
+  font-size: 14px;
+  font-weight: 600;
+}
+.section-header .sh-action {
+  font-size: 12px;
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 500;
+}
+.section-body { padding: 16px 20px; }
+
+/* UPCOMING LIST */
+.upcoming-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.upcoming-item:last-child { border-bottom: none; }
+.ui-date {
+  width: 40px; height: 44px;
+  background: var(--surface2);
+  border-radius: var(--radius-sm);
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.ui-date .day { font-size: 16px; font-weight: 600; line-height: 1; font-family: var(--font-mono); }
+.ui-date .mon { font-size: 9px; text-transform: uppercase; color: var(--text3); font-weight: 600; letter-spacing: .05em; }
+.ui-info { flex: 1; min-width: 0; }
+.ui-name { font-size: 13px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ui-cat { font-size: 11px; color: var(--text3); }
+.ui-days {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--text3);
+  white-space: nowrap;
+}
+.ui-days.soon { color: var(--accent); font-weight: 500; }
+
+/* CATEGORY PILLS */
+.cat-pill {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 3px 9px;
+  border-radius: 100px;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.cat-pill.national { background: rgba(200,75,49,.1); color: var(--red); }
+.cat-pill.telangana { background: rgba(212,97,10,.1); color: var(--orange); }
+.cat-pill.festival { background: rgba(45,122,79,.1); color: var(--green); }
+.cat-pill.event { background: rgba(44,95,138,.1); color: var(--blue); }
+.cat-pill.admin { background: rgba(107,63,160,.1); color: var(--purple); }
+.cat-pill.bank { background: rgba(232,160,32,.1); color: var(--accent2); }
+.cat-pill.manual { background: rgba(107,63,160,.12); color: var(--purple); }
+.cat-pill.telugu { background: rgba(0,128,128,.12); color: #007777; }
+
+/* LEGEND */
+.legend { display: flex; flex-wrap: wrap; gap: 10px; }
+.legend-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text2); }
+.legend-dot { width: 8px; height: 8px; border-radius: 50%; }
+
+/* ============================================================
+   CALENDAR PAGE
+   ============================================================ */
+.cal-controls {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 0 20px;
+  flex-wrap: wrap; gap: 12px;
+}
+.cal-nav { display: flex; align-items: center; gap: 8px; }
+.cal-nav-btn {
+  width: 32px; height: 32px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px;
+  color: var(--text2);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.cal-nav-btn:hover { background: var(--surface2); color: var(--text); }
+.cal-month-label {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 500;
+  min-width: 200px;
+  text-align: center;
+}
+.today-btn {
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 12px;
+  color: var(--text2);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.today-btn:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+.view-tabs { display: flex; gap: 4px; }
+.view-tab {
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-size: 12px;
+  color: var(--text2);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.view-tab:hover { background: var(--surface2); }
+.view-tab.active { background: var(--surface); border-color: var(--border); color: var(--text); font-weight: 500; }
+.filter-bar {
+  display: flex; gap: 8px; flex-wrap: wrap; padding: 0 0 16px;
+}
+.filter-btn {
+  padding: 5px 12px;
+  border-radius: 100px;
+  border: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--text2);
+  cursor: pointer;
+  transition: var(--transition);
+  background: var(--surface);
+}
+.filter-btn:hover { border-color: var(--text2); }
+.filter-btn.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+
+/* ══════════════════════════════════════════════════════
+   VIBRANT HOLIDAY CALENDAR
+   ══════════════════════════════════════════════════════ */
+.ac-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 40px rgba(0,0,0,.10);
+  min-height: 600px;
+}
+@media(max-width:900px) { .ac-wrapper { grid-template-columns: 1fr; } }
+
+/* ── Left Panel ──────────────────────────────────────── */
+.ac-left { border-right: 1px solid var(--border); display:flex; flex-direction:column; }
+
+.ac-header {
+  padding: 16px 20px;
+  background: linear-gradient(135deg,#1e3a5f 0%,#2c5f8a 60%,#3a7bd5 100%);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.ac-header-left { display:flex; align-items:center; gap:10px; }
+.ac-title { font-size:15px; font-weight:700; color:#fff; letter-spacing:.01em; }
+.ac-header-left i { color:rgba(255,255,255,.85); font-size:17px; }
+.ac-event-count {
+  background: rgba(255,255,255,.18);
+  color: #fff;
+  font-size: 12px; font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 100px;
+  border: 1px solid rgba(255,255,255,.25);
+  letter-spacing: .02em;
+}
+
+.ac-nav {
+  display: flex; align-items: center; gap: 8px;
+  padding: 12px 16px 10px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface2);
+}
+.ac-nav-btn {
+  width: 32px; height: 32px;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display:flex; align-items:center; justify-content:center;
+  font-size: 12px; color: var(--text2);
+  cursor: pointer; transition: var(--transition);
+  box-shadow: 0 1px 3px rgba(0,0,0,.06);
+}
+.ac-nav-btn:hover { background: #2c5f8a; color:#fff; border-color:#2c5f8a; }
+.ac-month-label {
+  font-size: 17px; font-weight: 700;
+  flex: 1; text-align: center; color: var(--text);
+  letter-spacing: -.01em;
+}
+.ac-today-pill {
+  background: linear-gradient(135deg,#2c5f8a,#3a7bd5);
+  color: #fff; border: none;
+  font-size: 11px; font-weight: 600;
+  padding: 5px 13px; border-radius: 100px;
+  cursor: pointer; transition: var(--transition);
+  box-shadow: 0 2px 8px rgba(44,95,138,.35);
+}
+.ac-today-pill:hover { transform:translateY(-1px); box-shadow:0 4px 12px rgba(44,95,138,.5); }
+
+/* Grid */
+.ac-grid-wrap { padding: 10px 10px 14px; flex:1; }
+.ac-weekdays { display:grid; grid-template-columns:repeat(7,1fr); margin-bottom:6px; }
+.ac-wd {
+  text-align:center; font-size:10.5px; font-weight:700;
+  text-transform:uppercase; letter-spacing:.06em;
+  color: var(--text3); padding:5px 0;
+}
+.ac-wd:first-child { color:#e05c5c; }
+.ac-wd:last-child  { color:#e05c5c; }
+
+.ac-days { display:grid; grid-template-columns:repeat(7,1fr); gap:3px; }
+
+/* ── Calendar Cell ───────────────────────────────────── */
+.ac-cell {
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  min-height: 82px;
+  padding: 5px 4px 4px;
+  cursor: pointer;
+  transition: all .18s ease;
+  position: relative;
+  background: var(--surface);
+  overflow: hidden;
+}
+.ac-cell::before {
+  content:'';
+  position:absolute; top:0; left:0; right:0;
+  height:3px;
+  background: transparent;
+  transition: background .2s;
+}
+.ac-cell:hover { transform:translateY(-1px); box-shadow:0 4px 14px rgba(0,0,0,.10); border-color:#c5d4e8; }
+.ac-cell.other-month { background:rgba(0,0,0,.015); border-color:transparent; opacity:.5; }
+.ac-cell.other-month .ac-cell-day { color:var(--text3); }
+
+/* Today highlight */
+.ac-cell.today {
+  border-color: #2c5f8a;
+  border-width: 2px;
+  background: linear-gradient(160deg,#f0f6ff,#e8f0fe);
+  box-shadow: 0 0 0 3px rgba(44,95,138,.12);
+}
+[data-theme="dark"] .ac-cell.today { background: rgba(44,95,138,.15); }
+.ac-cell.today::before { background: linear-gradient(90deg,#2c5f8a,#3a7bd5); }
+.ac-cell.today .ac-cell-day {
+  background: linear-gradient(135deg,#2c5f8a,#3a7bd5);
+  color: #fff; font-weight:800;
+  box-shadow: 0 2px 8px rgba(44,95,138,.45);
+}
+
+/* Weekend */
+.ac-cell.weekend:not(.other-month) .ac-cell-day { color: #d94f4f; font-weight:600; }
+.ac-cell.weekend:not(.other-month) { background: #fffafa; }
+[data-theme="dark"] .ac-cell.weekend:not(.other-month) { background: rgba(200,75,49,.04); }
+
+/* Holiday cell glow — applied via JS class */
+.ac-cell.has-national  { background: linear-gradient(160deg,#fff5f4,#fff); border-color:#f5c5be; }
+.ac-cell.has-national::before  { background: #e74c3c; }
+.ac-cell.has-festival  { background: linear-gradient(160deg,#f2fbf5,#fff); border-color:#b8dfc6; }
+.ac-cell.has-festival::before  { background: #27ae60; }
+.ac-cell.has-telangana { background: linear-gradient(160deg,#fff8ee,#fff); border-color:#f5d8a0; }
+.ac-cell.has-telangana::before { background: #e67e22; }
+.ac-cell.has-telugu    { background: linear-gradient(160deg,#f0fbfb,#fff); border-color:#a0d8d8; }
+.ac-cell.has-telugu::before    { background: #009999; }
+.ac-cell.has-event     { background: linear-gradient(160deg,#f0f6ff,#fff); border-color:#b8cef5; }
+.ac-cell.has-event::before     { background: #3498db; }
+.ac-cell.has-bank      { background: linear-gradient(160deg,#fffdf0,#fff); border-color:#f0e0a0; }
+.ac-cell.has-bank::before      { background: #f39c12; }
+[data-theme="dark"] .ac-cell.has-national  { background: rgba(200,75,49,.08); border-color:rgba(200,75,49,.25); }
+[data-theme="dark"] .ac-cell.has-festival  { background: rgba(39,174,96,.08); border-color:rgba(39,174,96,.25); }
+[data-theme="dark"] .ac-cell.has-telangana { background: rgba(230,126,34,.08); border-color:rgba(230,126,34,.25); }
+[data-theme="dark"] .ac-cell.has-telugu    { background: rgba(0,153,153,.08); border-color:rgba(0,153,153,.25); }
+
+.ac-cell-day {
+  width:26px; height:26px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:12.5px; font-weight:600;
+  border-radius:50%;
+  margin-bottom:4px;
+  transition: all .15s;
+}
+
+.ac-cell-events { display:flex; flex-direction:column; gap:2px; }
+
+/* ── Event Pills ─────────────────────────────────────── */
+.ac-evt {
+  font-size:9px; font-weight:700;
+  padding: 2px 6px 2px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap; overflow:hidden; text-overflow:ellipsis;
+  text-transform: capitalize;
+  transition: all .15s;
+  position: relative;
+  letter-spacing:.01em;
+  border-left: 3px solid transparent;
+}
+.ac-evt:hover { transform:translateX(1px); filter:brightness(.93); }
+
+/* Vibrant pill colors with left accent border */
+.ac-evt.national  { background:#fde8e4; color:#b71c1c; border-left-color:#e53935; }
+.ac-evt.telangana { background:#fff3e0; color:#bf360c; border-left-color:#f57c00; }
+.ac-evt.festival  { background:#e8f5e9; color:#1b5e20; border-left-color:#43a047; }
+.ac-evt.event     { background:#e3f2fd; color:#0d47a1; border-left-color:#1e88e5; }
+.ac-evt.admin     { background:#f3e5f5; color:#4a148c; border-left-color:#8e24aa; }
+.ac-evt.bank      { background:#fffde7; color:#f57f17; border-left-color:#fdd835; }
+.ac-evt.telugu    { background:#e0f7fa; color:#006064; border-left-color:#00acc1; }
+.ac-evt.manual    { background:#f3e5f5; color:#4a148c; border-left-color:#8e24aa; }
+[data-theme="dark"] .ac-evt.national  { background:rgba(229,57,53,.18);  color:#ff8a80; border-left-color:#e53935; }
+[data-theme="dark"] .ac-evt.telangana { background:rgba(245,124,0,.15);  color:#ffcc80; border-left-color:#f57c00; }
+[data-theme="dark"] .ac-evt.festival  { background:rgba(67,160,71,.15);  color:#a5d6a7; border-left-color:#43a047; }
+[data-theme="dark"] .ac-evt.event     { background:rgba(30,136,229,.15); color:#90caf9; border-left-color:#1e88e5; }
+[data-theme="dark"] .ac-evt.telugu    { background:rgba(0,172,193,.15);  color:#80deea; border-left-color:#00acc1; }
+[data-theme="dark"] .ac-evt.bank      { background:rgba(253,216,53,.12); color:#fff176; border-left-color:#fdd835; }
+
+.ac-evt-more {
+  font-size:9px; color:var(--text3); font-weight:600;
+  padding:1px 6px; cursor:pointer;
+  border-radius:3px; background:var(--surface2);
+  display:inline-block; margin-top:1px;
+}
+.ac-evt-more:hover { color:#2c5f8a; background:#e3f2fd; }
+.ac-cell.ac-selected:not(.today) {
+  border-color:#2c5f8a !important; border-width:2px;
+  box-shadow:0 0 0 3px rgba(44,95,138,.15);
+  background:linear-gradient(160deg,#f0f6ff,#fff) !important;
+}
+
+/* ── Right Panel ─────────────────────────────────────── */
+.ac-right { display:flex; flex-direction:column; background:var(--surface); }
+
+.ac-right-top {
+  padding: 16px 18px 14px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface2);
+}
+.ac-day-label {
+  font-size:9.5px; font-weight:700; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--text3); margin-bottom:3px;
+}
+.ac-day-value { font-size:16px; font-weight:800; color:var(--text); letter-spacing:-.01em; }
+
+.ac-today-events { flex:1; padding:12px 16px; overflow-y:auto; min-height:0; }
+.ac-no-events {
+  display:flex; flex-direction:column; align-items:center;
+  justify-content:center; padding:28px 0; gap:8px; color:var(--text3);
+}
+.ac-no-events i { font-size:30px; opacity:.2; }
+.ac-no-events p { font-size:13px; font-weight:500; }
+.ac-no-events span { font-size:11px; opacity:.7; }
+
+.ac-today-event-item {
+  display:flex; align-items:flex-start; gap:10px;
+  padding:10px 10px;
+  border-radius:10px;
+  margin-bottom:6px;
+  cursor:pointer;
+  transition: all .15s;
+  border: 1px solid transparent;
+}
+.ac-today-event-item:hover { background:var(--surface2); border-color:var(--border); transform:translateX(2px); }
+.ac-tei-left {
+  width:4px; border-radius:4px; align-self:stretch; flex-shrink:0; min-height:36px;
+}
+.ac-tei-icon {
+  width:32px; height:32px; border-radius:8px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:13px; flex-shrink:0;
+}
+.ac-tei-name { font-size:12.5px; font-weight:700; margin-bottom:2px; line-height:1.3; }
+.ac-tei-meta { font-size:10.5px; color:var(--text3); display:flex; align-items:center; gap:5px; }
+.ac-tei-badge {
+  font-size:9px; font-weight:700; padding:1px 6px; border-radius:100px;
+  text-transform:uppercase; letter-spacing:.04em;
+}
+
+/* Upcoming */
+.ac-upcoming { border-top:1px solid var(--border); padding:12px 16px 16px; }
+.ac-upcoming-label {
+  font-size:9.5px; font-weight:700; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--text3); margin-bottom:8px;
+}
+.ac-up-item {
+  display:flex; align-items:center; gap:8px;
+  padding:7px 8px; border-radius:8px;
+  cursor:pointer; transition:all .15s;
+  margin-bottom:2px;
+}
+.ac-up-item:hover { background:var(--surface2); transform:translateX(2px); }
+.ac-up-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+.ac-up-name { flex:1; font-size:11.5px; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.ac-up-tag {
+  font-size:9px; font-weight:700; padding:2px 7px; border-radius:100px;
+  background:#fde8e4; color:#b71c1c; flex-shrink:0; text-transform:uppercase; letter-spacing:.03em;
+}
+.ac-up-tag.festival  { background:#e8f5e9; color:#1b5e20; }
+.ac-up-tag.telangana { background:#fff3e0; color:#bf360c; }
+.ac-up-tag.event     { background:#e3f2fd; color:#0d47a1; }
+.ac-up-tag.telugu    { background:#e0f7fa; color:#006064; }
+.ac-up-tag.bank      { background:#fffde7; color:#f57f17; }
+.ac-up-date { font-size:10.5px; color:var(--text3); font-family:var(--font-mono); flex-shrink:0; font-weight:500; }
+
+/* Legend strip */
+.ac-legend {
+  display:flex; gap:12px; flex-wrap:wrap;
+  padding:10px 16px;
+  border-bottom:1px solid var(--border);
+  background:var(--surface2);
+}
+.ac-legend-item { display:flex; align-items:center; gap:5px; font-size:10px; color:var(--text2); font-weight:500; }
+.ac-legend-dot { width:8px; height:8px; border-radius:2px; flex-shrink:0; }
+
+/* Keep old classes for week/year */
+.cell-event{font-size:10px;padding:2px 5px;border-radius:3px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500;transition:var(--transition);}
+.cell-event.national{background:rgba(200,75,49,.12);color:var(--red);}
+.cell-event.telangana{background:rgba(212,97,10,.12);color:var(--orange);}
+.cell-event.festival{background:rgba(45,122,79,.12);color:var(--green);}
+.cell-event.event{background:rgba(44,95,138,.12);color:var(--blue);}
+.cell-event.admin{background:rgba(107,63,160,.12);color:var(--purple);}
+.cell-event.bank{background:rgba(232,160,32,.12);color:var(--accent2);}
+.cell-event.telugu{background:rgba(0,128,128,.12);color:#007777;}
+.cell-more{font-size:10px;color:var(--text3);cursor:pointer;padding:1px 4px;}
+.cell-more:hover{color:var(--accent);}
+
+/* WEEKLY VIEW */
+.week-grid {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.week-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface2);
+}
+.week-day-header {
+  padding: 10px 12px;
+  border-right: 1px solid var(--border);
+  text-align: center;
+}
+.week-day-header:last-child { border-right: none; }
+.wdh-name { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--text3); font-weight: 600; }
+.wdh-date {
+  font-size: 20px;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  line-height: 1.3;
+}
+.wdh-date.today-date { color: var(--accent); }
+.week-events-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  min-height: 100px;
+}
+.week-day-cell {
+  border-right: 1px solid var(--border);
+  padding: 8px;
+  display: flex; flex-direction: column; gap: 4px;
+  min-height: 100px;
+}
+.week-day-cell:last-child { border-right: none; }
+
+/* YEARLY VIEW */
+.year-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 16px;
+}
+.mini-cal {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: box-shadow .2s;
+}
+.mini-cal:hover { box-shadow: var(--shadow-md); }
+.mini-cal-header {
+  padding: 11px 14px 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  display: flex; align-items: center; justify-content: space-between;
+  letter-spacing: .01em;
+}
+.mini-cal-header .mch-count {
+  font-size: 10px; font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 100px;
+  background: var(--surface2);
+  color: var(--text3);
+  font-family: var(--font-mono);
+}
+.mini-cal-header .mch-count.has-events {
+  background: rgba(200,75,49,.12);
+  color: var(--red);
+}
+.mini-cal-grid { padding: 8px 8px 10px; }
+.mini-wd-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 4px;
+}
+.mini-wd {
+  text-align: center; font-size: 8.5px; font-weight: 700;
+  text-transform: uppercase; color: var(--text3); padding: 2px 0;
+  letter-spacing: .04em;
+}
+.mini-wd:first-child, .mini-wd:last-child { color: #e05c5c; }
+.mini-days-row { display: grid; grid-template-columns: repeat(7, 1fr); gap: 1px; }
+
+/* Base mini cell */
+.mini-cell {
+  text-align: center;
+  padding: 3px 1px;
+  font-size: 10.5px;
+  font-weight: 500;
+  border-radius: 5px;
+  cursor: default;
+  transition: all .12s;
+  position: relative;
+  line-height: 1.7;
+}
+.mini-cell.clickable { cursor: pointer; }
+.mini-cell.clickable:hover { transform: scale(1.18); z-index: 2; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+.mini-cell.other { color: var(--text3); opacity: .35; }
+.mini-cell.weekend-cell:not(.other) { color: #d94f4f; }
+
+/* Today */
+.mini-cell.today-mini {
+  background: linear-gradient(135deg, #2c5f8a, #3a7bd5) !important;
+  color: #fff !important;
+  font-weight: 800;
+  box-shadow: 0 2px 8px rgba(44,95,138,.45);
+  border-radius: 50%;
+}
+
+/* ── Vibrant Holiday Cell Colors ─────────────────── */
+.mini-cell.hcat-national {
+  background: linear-gradient(135deg, #e53935, #ef5350);
+  color: #fff; font-weight: 700; border-radius: 5px;
+}
+.mini-cell.hcat-festival {
+  background: linear-gradient(135deg, #43a047, #66bb6a);
+  color: #fff; font-weight: 700; border-radius: 5px;
+}
+.mini-cell.hcat-telangana {
+  background: linear-gradient(135deg, #f57c00, #ffa726);
+  color: #fff; font-weight: 700; border-radius: 5px;
+}
+.mini-cell.hcat-telugu {
+  background: linear-gradient(135deg, #00897b, #26a69a);
+  color: #fff; font-weight: 700; border-radius: 5px;
+}
+.mini-cell.hcat-event {
+  background: linear-gradient(135deg, #1e88e5, #42a5f5);
+  color: #fff; font-weight: 700; border-radius: 5px;
+}
+.mini-cell.hcat-bank {
+  background: linear-gradient(135deg, #f9a825, #ffca28);
+  color: #5d4037; font-weight: 700; border-radius: 5px;
+}
+.mini-cell.hcat-manual {
+  background: linear-gradient(135deg, #8e24aa, #ab47bc);
+  color: #fff; font-weight: 700; border-radius: 5px;
+}
+.mini-cell.hcat-admin {
+  background: linear-gradient(135deg, #6d4c41, #8d6e63);
+  color: #fff; font-weight: 700; border-radius: 5px;
+}
+
+/* Multi-event: overlay dot strip at bottom */
+.mini-cell .mini-dots {
+  position: absolute;
+  bottom: 1px; left: 50%; transform: translateX(-50%);
+  display: flex; gap: 2px;
+}
+.mini-cell .mini-dot {
+  width: 4px; height: 4px; border-radius: 50%;
+}
+
+/* Dark mode adjustments */
+[data-theme="dark"] .mini-cell.hcat-national  { background: linear-gradient(135deg,rgba(229,57,53,.85),rgba(239,83,80,.85)); }
+[data-theme="dark"] .mini-cell.hcat-festival  { background: linear-gradient(135deg,rgba(67,160,71,.85),rgba(102,187,106,.85)); }
+[data-theme="dark"] .mini-cell.hcat-telangana { background: linear-gradient(135deg,rgba(245,124,0,.85),rgba(255,167,38,.85)); }
+[data-theme="dark"] .mini-cell.hcat-telugu    { background: linear-gradient(135deg,rgba(0,137,123,.85),rgba(38,166,154,.85)); }
+[data-theme="dark"] .mini-cell.hcat-event     { background: linear-gradient(135deg,rgba(30,136,229,.85),rgba(66,165,245,.85)); }
+[data-theme="dark"] .mini-cell.hcat-bank      { background: linear-gradient(135deg,rgba(249,168,37,.85),rgba(255,202,40,.85)); }
+
+/* Year view legend */
+.year-legend {
+  display: flex; gap: 12px; flex-wrap: wrap;
+  padding: 12px 0 16px;
+}
+.year-legend-item { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--text2); font-weight: 500; }
+.year-legend-swatch {
+  width: 16px; height: 16px; border-radius: 4px;
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   HOLIDAYS LIST PAGE
+   ============================================================ */
+.list-controls {
+  display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap;
+}
+.list-controls select {
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+.holiday-table {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.ht-head {
+  display: grid;
+  grid-template-columns: 50px 1fr 120px 140px 90px;
+  background: var(--surface2);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 20px;
+}
+.ht-th {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--text3);
+}
+.ht-row {
+  display: grid;
+  grid-template-columns: 50px 1fr 120px 140px 90px;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+  transition: var(--transition);
+  cursor: pointer;
+}
+.ht-row:last-child { border-bottom: none; }
+.ht-row:hover { background: var(--surface2); }
+.ht-num { font-size: 12px; color: var(--text3); font-family: var(--font-mono); }
+.ht-name { font-size: 13px; font-weight: 500; }
+.ht-sub { font-size: 11px; color: var(--text3); }
+.ht-date { font-size: 12px; font-family: var(--font-mono); color: var(--text2); }
+.ht-actions { display: flex; gap: 6px; }
+.ht-action-btn {
+  width: 26px; height: 26px;
+  border-radius: var(--radius-sm);
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px;
+  color: var(--text2);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.ht-action-btn:hover { background: var(--surface); color: var(--text); }
+.ht-action-btn.del:hover { background: rgba(200,75,49,.1); color: var(--red); border-color: var(--red); }
+
+/* ============================================================
+   MODAL
+   ============================================================ */
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.4);
+  backdrop-filter: blur(4px);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 1000;
+  opacity: 0; pointer-events: none;
+  transition: opacity .2s;
+}
+.modal-overlay.open { opacity: 1; pointer-events: all; }
+.modal {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  width: 90%; max-width: 480px;
+  max-height: 80vh;
+  overflow-y: auto;
+  transform: translateY(10px) scale(.98);
+  transition: transform .2s;
+}
+.modal-overlay.open .modal { transform: translateY(0) scale(1); }
+.modal-header {
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.modal-header h3 { font-size: 15px; font-weight: 600; }
+.modal-close {
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; color: var(--text2);
+  cursor: pointer; transition: var(--transition);
+}
+.modal-close:hover { background: var(--border); }
+.modal-body { padding: 20px 24px; }
+.modal-body .event-detail-row {
+  display: flex; gap: 12px; margin-bottom: 14px;
+  align-items: flex-start;
+}
+.edr-label { font-size: 12px; color: var(--text3); width: 90px; flex-shrink: 0; padding-top: 2px; }
+.edr-value { font-size: 13px; font-weight: 500; }
+.event-desc {
+  font-size: 13px; color: var(--text2); line-height: 1.7;
+  padding: 14px;
+  background: var(--surface2);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  margin-top: 8px;
+}
+.importance-bar {
+  height: 4px; border-radius: 2px;
+  background: var(--border);
+  margin-top: 8px; overflow: hidden;
+}
+.importance-fill { height: 100%; border-radius: 2px; transition: width .4s ease; }
+
+/* FORM STYLES */
+.form-group { margin-bottom: 14px; }
+.form-group label { display: block; font-size: 12px; font-weight: 500; color: var(--text2); margin-bottom: 5px; }
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface2);
+  color: var(--text);
+  font-size: 13px;
+  outline: none;
+  transition: var(--transition);
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--accent);
+  background: var(--surface);
+}
+.form-group textarea { resize: vertical; min-height: 80px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.btn {
+  padding: 9px 18px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.btn-primary { background: var(--accent); color: #fff; border: 1px solid var(--accent); }
+.btn-primary:hover { background: #b03f27; border-color: #b03f27; }
+.btn-secondary { background: var(--surface2); color: var(--text2); border: 1px solid var(--border); }
+.btn-secondary:hover { background: var(--border); }
+.btn-sm { padding: 6px 12px; font-size: 12px; }
+.modal-footer {
+  padding: 14px 24px;
+  border-top: 1px solid var(--border);
+  display: flex; gap: 8px; justify-content: flex-end;
+}
+
+/* ============================================================
+   ADMIN PAGE
+   ============================================================ */
+.admin-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media(max-width:700px) { .admin-grid { grid-template-columns: 1fr; } }
+.admin-events-list { max-height: 400px; overflow-y: auto; }
+.admin-event-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  transition: var(--transition);
+}
+.admin-event-item:hover { background: var(--surface2); }
+.admin-event-item:last-child { border-bottom: none; }
+.aei-name { flex: 1; font-size: 13px; font-weight: 500; }
+.aei-date { font-size: 11px; color: var(--text3); font-family: var(--font-mono); }
+.aei-actions { display: flex; gap: 4px; }
+
+/* ============================================================
+   TOAST NOTIFICATION
+   ============================================================ */
+#toast-container {
+  position: fixed; bottom: 24px; right: 24px;
+  display: flex; flex-direction: column; gap: 8px;
+  z-index: 2000;
+}
+.toast {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  padding: 12px 16px;
+  display: flex; align-items: center; gap: 10px;
+  font-size: 13px;
+  min-width: 240px;
+  animation: slideIn .2s ease;
+}
+.toast.success { border-left: 3px solid var(--green); }
+.toast.error { border-left: 3px solid var(--red); }
+.toast.info { border-left: 3px solid var(--blue); }
+@keyframes slideIn { from { transform: translateX(20px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+
+/* ============================================================
+   EXPORT BUTTONS
+   ============================================================ */
+.export-bar {
+  display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap;
+}
+.export-btn {
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 12px;
+  color: var(--text2);
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex; align-items: center; gap: 6px;
+}
+.export-btn:hover { background: var(--surface2); }
+.export-btn i { font-size: 12px; }
+
+/* ============================================================
+   STATS PAGE
+   ============================================================ */
+.chart-container {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+.bar-chart { display: flex; flex-direction: column; gap: 10px; margin-top: 16px; }
+.bar-row { display: flex; align-items: center; gap: 12px; }
+.bar-label { width: 130px; font-size: 12px; color: var(--text2); text-align: right; flex-shrink: 0; }
+.bar-track { flex: 1; height: 20px; background: var(--surface2); border-radius: 4px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 4px; transition: width .6s ease; display: flex; align-items: center; padding-left: 8px; }
+.bar-val { font-size: 11px; font-weight: 600; color: #fff; }
+
+/* MONTH HEATMAP */
+.month-heat {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 8px;
+  margin-top: 16px;
+}
+.heat-cell {
+  aspect-ratio: 1;
+  border-radius: 4px;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.heat-cell:hover { transform: scale(1.08); }
+.heat-mon { font-size: 9px; text-transform: uppercase; color: rgba(255,255,255,.7); font-weight: 600; }
+.heat-count { font-size: 14px; font-weight: 700; color: #fff; font-family: var(--font-mono); }
+
+/* MONTH HOLIDAY SIDEBAR ITEMS */
+.month-hol-item {
+  display:flex; align-items:center; gap:8px;
+  padding:7px 8px 7px 10px;
+  margin-bottom:4px;
+  border-radius:8px;
+  background:var(--surface);
+  cursor:pointer;
+  transition:all .15s;
+  border-left:3px solid #999;
+  box-shadow:0 1px 3px rgba(0,0,0,.05);
+}
+.month-hol-item:hover { transform:translateX(2px); box-shadow:0 2px 8px rgba(0,0,0,.10); }
+.month-hol-date {
+  min-width:28px; text-align:center;
+  font-size:9px; color:var(--text3); line-height:1.4;
+  font-family:var(--font-mono); text-transform:uppercase; letter-spacing:.03em;
+}
+.month-hol-date strong { font-size:14px; color:var(--text); display:block; }
+.month-hol-ico {
+  width:26px; height:26px; border-radius:6px;
+  display:flex; align-items:center; justify-content:center; flex-shrink:0;
+}
+.month-hol-info { flex:1; min-width:0; }
+.month-hol-name { font-size:11.5px; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.month-hol-cat { font-size:9.5px; font-weight:600; text-transform:uppercase; letter-spacing:.04em; margin-top:1px; }
+
+/* IMPORT MODAL */
+.import-drop {
+  border:2px dashed var(--border);
+  border-radius:var(--radius);
+  padding:32px 20px;
+  text-align:center;
+  transition:var(--transition);
+  cursor:pointer;
+  margin-bottom:16px;
+}
+.import-drop:hover, .import-drop.dragover { border-color:var(--accent); background:rgba(200,75,49,.04); }
+.import-drop i { font-size:32px; color:var(--text3); display:block; margin-bottom:10px; }
+.import-drop p { font-size:13px; color:var(--text2); }
+.import-drop span { font-size:11px; color:var(--text3); }
+.import-preview { max-height:200px; overflow-y:auto; margin-top:10px; }
+.import-row { display:flex; gap:8px; align-items:center; padding:6px 8px; border-radius:6px; background:var(--surface2); margin-bottom:4px; font-size:12px; }
+.import-row-name { flex:1; font-weight:500; }
+.import-row-date { color:var(--text3); font-size:11px; font-family:var(--font-mono); }
+
+/* SCROLL TO TOP */
+#scrollTop {
+  position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
+  width: 36px; height: 36px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  color: var(--text2);
+  font-size: 13px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s;
+  z-index: 100;
+}
+#scrollTop.show { opacity: 1; pointer-events: all; }
+#scrollTop:hover { color: var(--text); background: var(--surface2); }
+
+/* MANUAL HOLIDAY BUTTON */
+.manual-holiday-btn {
+  padding: 7px 16px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--purple);
+  background: rgba(107,63,160,.08);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--purple);
+  cursor: pointer;
+  transition: var(--transition);
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.manual-holiday-btn:hover { background: var(--purple); color: #fff; }
+
+/* RESPONSIVE */
+@media(max-width:768px) {
+  #sidebar { position: fixed; left: -220px; transition: left .25s; }
+  #sidebar.open { left: 0; }
+  .ht-head, .ht-row { grid-template-columns: 30px 1fr 90px; }
+  .ht-th:nth-child(3), .ht-row > *:nth-child(3) { display: none; }
+  .ht-th:nth-child(5), .ht-row > *:nth-child(5) { display: none; }
+}
+.mob-menu-btn {
+  display: none;
+  width: 32px; height: 32px;
+  border-radius: var(--radius-sm);
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  align-items: center; justify-content: center;
+  cursor: pointer; font-size: 14px; color: var(--text2);
+}
+@media(max-width:768px) { .mob-menu-btn { display: flex; } }
+</style>
+</head>
+<body>
+<div id="app">
+  <!-- SIDEBAR -->
+  <aside id="sidebar">
+    <div class="sidebar-logo">
+      <h1>🇮🇳 Holiday Calendar</h1>
+      <span>India & Telangana · 2025–2027</span>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Navigation</div>
+      <div class="nav-item active" onclick="showPage('dashboard',this)"><i class="fa fa-gauge"></i>Dashboard</div>
+      <div class="nav-item" onclick="showPage('calendar',this)"><i class="fa fa-calendar-days"></i>Calendar</div>
+      <div class="nav-item" onclick="showPage('holidays',this)"><i class="fa fa-list"></i>All Holidays</div>
+      <div class="nav-item" onclick="showPage('stats',this)"><i class="fa fa-chart-bar"></i>Statistics</div>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Categories</div>
+      <div class="nav-item" onclick="filterAndGo('national')"><i class="fa fa-flag" style="color:var(--red)"></i>National Holidays</div>
+      <div class="nav-item" onclick="filterAndGo('telangana')"><i class="fa fa-map-pin" style="color:var(--orange)"></i>Telangana</div>
+      <div class="nav-item" onclick="filterAndGo('festival')"><i class="fa fa-star" style="color:var(--green)"></i>Festivals</div>
+      <div class="nav-item" onclick="filterAndGo('event')"><i class="fa fa-calendar-check" style="color:var(--blue)"></i>Events & Days</div>
+    </div>
+    <div class="sidebar-bottom">
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme"><i class="fa fa-moon" id="themeIcon"></i></button>
+      <button class="admin-btn" id="adminBtn" onclick="openAdminLogin()"><i class="fa fa-lock"></i><span id="adminBtnText">Admin</span></button>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main id="main">
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <button class="mob-menu-btn" onclick="document.getElementById('sidebar').classList.toggle('open')"><i class="fa fa-bars"></i></button>
+      <div class="topbar-title" id="pageTitle">Dashboard</div>
+      <div class="search-wrap">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Search holidays, festivals…" id="searchInput" oninput="handleSearch(this.value)">
+        <div id="searchResults"></div>
+      </div>
+      <button class="manual-holiday-btn" onclick="openManualHoliday()"><i class="fa fa-calendar-plus"></i>+ Add Holiday</button>
+      <div class="clock" id="clock">--:--:--</div>
+    </div>
+
+    <!-- DASHBOARD PAGE -->
+    <div class="page active" id="page-dashboard">
+      <div class="page-content">
+        <!-- Stats -->
+        <div class="stats-grid" id="statsGrid"></div>
+        <!-- Two Col -->
+        <div class="two-col">
+          <div>
+            <!-- This Month -->
+            <div class="section-card" style="margin-bottom:20px">
+              <div class="section-header">
+                <h3>This Month's Holidays</h3>
+                <span class="sh-action" onclick="showPage('calendar',document.querySelectorAll('.nav-item')[1])">View Calendar →</span>
+              </div>
+              <div class="section-body" id="thisMonthList"></div>
+            </div>
+            <!-- Legend -->
+            <div class="section-card">
+              <div class="section-header"><h3>Category Legend</h3></div>
+              <div class="section-body">
+                <div class="legend">
+                  <div class="legend-item"><div class="legend-dot" style="background:var(--red)"></div>National Holidays</div>
+                  <div class="legend-item"><div class="legend-dot" style="background:var(--orange)"></div>Telangana State</div>
+                  <div class="legend-item"><div class="legend-dot" style="background:var(--green)"></div>Festivals</div>
+                  <div class="legend-item"><div class="legend-dot" style="background:var(--blue)"></div>Events & Days</div>
+                  <div class="legend-item"><div class="legend-dot" style="background:var(--purple)"></div>Admin Events</div>
+                  <div class="legend-item"><div class="legend-dot" style="background:var(--accent2)"></div>Bank Holidays</div>
+                  <div class="legend-item"><div class="legend-dot" style="background:#007777"></div>Telugu Occasions</div>
+                  <div class="legend-item"><div class="legend-dot" style="background:var(--purple)"></div>Manual Holidays</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Upcoming Sidebar -->
+          <div class="section-card" style="align-self:start">
+            <div class="section-header">
+              <h3>Upcoming</h3>
+              <span class="sh-action" id="upcomingToggleText" onclick="toggleUpcomingView()">Show All</span>
+            </div>
+            <div class="section-body" id="upcomingList" style="padding:8px 12px"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CALENDAR PAGE -->
+    <div class="page" id="page-calendar">
+      <div class="page-content" style="padding:20px">
+        <div style="margin-bottom:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--text3);margin-right:4px">Filter:</div>
+          <button class="filter-btn active" onclick="setCalFilter('all',this)">All</button>
+          <button class="filter-btn" onclick="setCalFilter('national',this)">National</button>
+          <button class="filter-btn" onclick="setCalFilter('telangana',this)">Telangana</button>
+          <button class="filter-btn" onclick="setCalFilter('festival',this)">Festivals</button>
+          <button class="filter-btn" onclick="setCalFilter('telugu',this)">Telugu</button>
+          <button class="filter-btn" onclick="setCalFilter('event',this)">Events</button>
+          <button class="filter-btn" onclick="setCalFilter('manual',this)">Manual</button>
+          <div style="margin-left:auto;display:flex;gap:6px;align-items:center">
+            <select id="calYearSelect" onchange="state.calYear=+this.value;renderCalendar()" style="padding:5px 10px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:12px;cursor:pointer">
+              <option value="2025" id="cyOpt2025">2025</option>
+              <option value="2026" id="cyOpt2026">2026</option>
+              <option value="2027" id="cyOpt2027">2027</option>
+            </select>
+            <button class="manual-holiday-btn" onclick="openImportHoliday()" style="padding:5px 12px;font-size:11px"><i class="fa fa-file-import"></i>Import</button>
+            <button class="view-tab active" onclick="setView('month',this)">Month</button>
+            <button class="view-tab" onclick="setView('week',this)">Week</button>
+            <button class="view-tab" onclick="setView('year',this)">Year</button>
+          </div>
+        </div>
+        <div id="calMonthLabel" style="display:none"></div>
+        <div id="calendarView"></div>
+      </div>
+    </div>
+
+    <!-- HOLIDAYS LIST PAGE -->
+    <div class="page" id="page-holidays">
+      <div class="page-content">
+        <div class="list-controls">
+          <select id="listCatFilter" onchange="renderHolidayList()">
+            <option value="all">All Categories</option>
+            <option value="national">National Holidays</option>
+            <option value="telangana">Telangana</option>
+            <option value="festival">Festivals</option>
+            <option value="event">Events & Days</option>
+            <option value="telugu">Telugu Occasions</option>
+            <option value="admin">Admin Events</option>
+            <option value="manual">Manual Holidays</option>
+          </select>
+          <select id="listYearFilter" onchange="renderHolidayList()">
+            <option value="all">All Years</option>
+            <option value="2025">2025</option>
+            <option value="2026">2026</option>
+            <option value="2027">2027</option>
+          </select>
+          <select id="listMonthFilter" onchange="renderHolidayList()">
+            <option value="all">All Months</option>
+            <option value="0">January</option><option value="1">February</option>
+            <option value="2">March</option><option value="3">April</option>
+            <option value="4">May</option><option value="5">June</option>
+            <option value="6">July</option><option value="7">August</option>
+            <option value="8">September</option><option value="9">October</option>
+            <option value="10">November</option><option value="11">December</option>
+          </select>
+          <select id="listSortFilter" onchange="renderHolidayList()">
+            <option value="date">Sort by Date</option>
+            <option value="name">Sort by Name</option>
+          </select>
+        </div>
+        <div class="export-bar">
+          <button class="export-btn" onclick="exportCSV()"><i class="fa fa-file-csv"></i>Export CSV</button>
+          <button class="export-btn" onclick="exportPDF()"><i class="fa fa-file-pdf"></i>Export PDF</button>
+          <button class="manual-holiday-btn" onclick="openManualHoliday()"><i class="fa fa-calendar-plus"></i>Add Manual Holiday</button>
+        </div>
+        <div class="holiday-table">
+          <div class="ht-head">
+            <div class="ht-th">#</div>
+            <div class="ht-th">Holiday / Festival</div>
+            <div class="ht-th">Category</div>
+            <div class="ht-th">Date</div>
+            <div class="ht-th">Actions</div>
+          </div>
+          <div id="holidayListBody"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STATS PAGE -->
+    <div class="page" id="page-stats">
+      <div class="page-content">
+        <div class="two-col">
+          <div>
+            <div class="chart-container" style="margin-bottom:20px">
+              <h3 style="font-size:14px;font-weight:600">Holidays by Category</h3>
+              <div class="bar-chart" id="catBarChart"></div>
+            </div>
+            <div class="chart-container">
+              <h3 style="font-size:14px;font-weight:600">Monthly Distribution</h3>
+              <div class="month-heat" id="monthHeat"></div>
+            </div>
+          </div>
+          <div>
+            <div class="section-card">
+              <div class="section-header"><h3>Quick Stats</h3></div>
+              <div class="section-body" id="quickStatsBody"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- MODALS -->
+<!-- Event Detail Modal -->
+<div class="modal-overlay" id="eventModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 id="eventModalTitle">Event Details</h3>
+      <button class="modal-close" onclick="closeModal('eventModal')"><i class="fa fa-xmark"></i></button>
+    </div>
+    <div class="modal-body" id="eventModalBody"></div>
+  </div>
+</div>
+
+<!-- Admin Login Modal -->
+<div class="modal-overlay" id="loginModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>Admin Login</h3>
+      <button class="modal-close" onclick="closeModal('loginModal')"><i class="fa fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" id="loginUser" placeholder="admin">
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="loginPass" placeholder="••••••••">
+      </div>
+      <p style="font-size:11px;color:var(--text3);margin-top:4px">Default: admin / admin123</p>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('loginModal')">Cancel</button>
+      <button class="btn btn-primary" onclick="doLogin()"><i class="fa fa-unlock"></i>Login</button>
+    </div>
+  </div>
+</div>
+
+<!-- Add Event Modal -->
+<div class="modal-overlay" id="addEventModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 id="addEventTitle">Add Event</h3>
+      <button class="modal-close" onclick="closeModal('addEventModal')"><i class="fa fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <input type="hidden" id="editEventId">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Event Name *</label>
+          <input type="text" id="evName" placeholder="Event name">
+        </div>
+        <div class="form-group">
+          <label>Date *</label>
+          <input type="date" id="evDate">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Category</label>
+          <select id="evCat">
+            <option value="admin">Custom Event</option>
+            <option value="national">National Holiday</option>
+            <option value="telangana">Telangana</option>
+            <option value="festival">Festival</option>
+            <option value="event">Event / Day</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>State</label>
+          <select id="evState">
+            <option value="All India">All India</option>
+            <option value="Telangana">Telangana</option>
+            <option value="National">National</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Description</label>
+        <textarea id="evDesc" placeholder="Brief description…"></textarea>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('addEventModal')">Cancel</button>
+      <button class="btn btn-primary" onclick="saveEvent()"><i class="fa fa-save"></i>Save Event</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- Manual Holiday Modal -->
+<div class="modal-overlay" id="manualHolidayModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3><i class="fa fa-calendar-plus" style="color:var(--purple);margin-right:6px"></i>Add Manual Holiday</h3>
+      <button class="modal-close" onclick="closeModal('manualHolidayModal')"><i class="fa fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <p style="font-size:12px;color:var(--text3);margin-bottom:16px">Add personal, office, or regional holidays visible only on this device.</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Holiday Name *</label>
+          <input type="text" id="mhName" placeholder="e.g. Office Closed">
+        </div>
+        <div class="form-group">
+          <label>Date *</label>
+          <input type="date" id="mhDate">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Type</label>
+          <select id="mhType">
+            <option value="manual">Personal / Manual</option>
+            <option value="national">National</option>
+            <option value="telangana">Telangana</option>
+            <option value="telugu">Telugu Occasion</option>
+            <option value="festival">Festival</option>
+            <option value="event">Event / Day</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Repeat</label>
+          <select id="mhRepeat">
+            <option value="none">No Repeat</option>
+            <option value="yearly">Every Year</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Notes / Description</label>
+        <textarea id="mhDesc" placeholder="Optional notes…"></textarea>
+      </div>
+      <div id="mhSavedList" style="margin-top:12px"></div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('manualHolidayModal')">Cancel</button>
+      <button class="btn btn-primary" onclick="saveManualHoliday()"><i class="fa fa-calendar-check"></i>Save Holiday</button>
+    </div>
+  </div>
+</div>
+
+<!-- Import Holiday Modal -->
+<div class="modal-overlay" id="importHolidayModal">
+  <div class="modal" style="max-width:520px">
+    <div class="modal-header">
+      <h3><i class="fa fa-file-import" style="color:var(--blue);margin-right:6px"></i>Import Holidays</h3>
+      <button class="modal-close" onclick="closeModal('importHolidayModal')"><i class="fa fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <p style="font-size:12px;color:var(--text3);margin-bottom:14px">Import holidays from a CSV or JSON file. CSV format: <code style="background:var(--surface2);padding:1px 5px;border-radius:3px;font-size:11px">Name,Date(YYYY-MM-DD),Category,State,Description</code></p>
+      <div class="import-drop" id="importDrop" onclick="document.getElementById('importFileInput').click()" ondragover="event.preventDefault();this.classList.add('dragover')" ondragleave="this.classList.remove('dragover')" ondrop="handleImportDrop(event)">
+        <i class="fa fa-cloud-arrow-up"></i>
+        <p>Click to browse or drag & drop a file here</p>
+        <span>Supports .csv and .json files</span>
+      </div>
+      <input type="file" id="importFileInput" accept=".csv,.json" style="display:none" onchange="handleImportFile(this)">
+      <div id="importPreview" class="import-preview"></div>
+      <div id="importStatus" style="font-size:12px;color:var(--green);margin-top:8px;display:none"></div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('importHolidayModal')">Cancel</button>
+      <button class="btn btn-primary" id="importConfirmBtn" onclick="confirmImport()" disabled style="opacity:.5"><i class="fa fa-check"></i>Import Holidays</button>
+    </div>
+  </div>
+</div>
+
+<!-- Admin Dashboard (inline section) -->
+<div id="adminSection" style="display:none"></div>
+
+<!-- Toast Container -->
+<div id="toast-container"></div>
+
+<!-- Scroll To Top -->
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fa fa-arrow-up"></i></button>
+
+<script>
+/* ============================================================
+   DATA
+   ============================================================ */
+const HOLIDAYS_2025 = [
+  // NATIONAL HOLIDAYS
+  {id:'n1',name:'New Year\'s Day',date:'2025-01-01',cat:'national',state:'All India',desc:'The first day of the Gregorian calendar year, celebrated with great enthusiasm across India.',importance:3},
+  {id:'n2',name:'National Youth Day',date:'2025-01-12',cat:'national',state:'All India',desc:'Celebrated on the birthday of Swami Vivekananda to honor the youth of India.',importance:2},
+  {id:'n3',name:'Army Day',date:'2025-01-15',cat:'national',state:'All India',desc:'Celebrated to honor the Indian Army and its brave soldiers who protect the nation.',importance:2},
+  {id:'n4',name:'Republic Day',date:'2025-01-26',cat:'national',state:'All India',desc:'Marks the date when the Constitution of India came into effect in 1950, replacing the Government of India Act.',importance:5},
+  {id:'n5',name:'Martyrs\' Day',date:'2025-01-30',cat:'national',state:'All India',desc:'Commemorates the assassination of Mahatma Gandhi on January 30, 1948.',importance:3},
+  {id:'n6',name:'National Science Day',date:'2025-02-28',cat:'national',state:'All India',desc:'Marks the discovery of the Raman Effect by Sir C.V. Raman on February 28, 1928.',importance:2},
+  {id:'n7',name:'Holi',date:'2025-03-14',cat:'festival',state:'All India',desc:'The festival of colors celebrating the arrival of spring and the victory of good over evil.',importance:5},
+  {id:'n8',name:'Good Friday',date:'2025-04-18',cat:'festival',state:'All India',desc:'Commemorates the crucifixion of Jesus Christ and his death at Calvary.',importance:4},
+  {id:'n9',name:'Easter Sunday',date:'2025-04-20',cat:'festival',state:'All India',desc:'Celebrates the resurrection of Jesus Christ from the dead.',importance:4},
+  {id:'n10',name:'Ambedkar Jayanti',date:'2025-04-14',cat:'national',state:'All India',desc:'Birth anniversary of Dr. B.R. Ambedkar, father of the Indian Constitution and champion of Dalit rights.',importance:5},
+  {id:'n11',name:'Rama Navami',date:'2025-04-06',cat:'festival',state:'All India',desc:'Hindu festival celebrating the birth of Lord Rama, the seventh avatar of Lord Vishnu.',importance:4},
+  {id:'n12',name:'Hanuman Jayanti',date:'2025-04-12',cat:'festival',state:'All India',desc:'Celebrates the birth of Lord Hanuman, the devoted companion of Lord Rama.',importance:4},
+  {id:'n13',name:'Labour Day',date:'2025-05-01',cat:'national',state:'All India',desc:'International Workers\' Day, honoring the contributions of laborers and the working class.',importance:3},
+  {id:'n14',name:'World Environment Day',date:'2025-06-05',cat:'event',state:'All India',desc:'Principal UN day for encouraging awareness and action for the protection of our environment.',importance:3},
+  {id:'n15',name:'International Yoga Day',date:'2025-06-21',cat:'event',state:'All India',desc:'An initiative by India to raise awareness of the benefits of practising yoga.',importance:3},
+  {id:'n16',name:'Independence Day',date:'2025-08-15',cat:'national',state:'All India',desc:'Marks India\'s independence from British colonial rule in 1947. A national holiday with flag hoisting ceremonies.',importance:5},
+  {id:'n17',name:'Raksha Bandhan',date:'2025-08-09',cat:'festival',state:'All India',desc:'Festival celebrating the bond of love between brothers and sisters.',importance:4},
+  {id:'n18',name:'Janmashtami',date:'2025-08-16',cat:'festival',state:'All India',desc:'Hindu festival celebrating the birth of Lord Krishna, the eighth avatar of Lord Vishnu.',importance:4},
+  {id:'n19',name:'Teachers\' Day',date:'2025-09-05',cat:'national',state:'All India',desc:'Celebrated on the birthday of Dr. Sarvepalli Radhakrishnan to honor teachers and educators.',importance:3},
+  {id:'n20',name:'Gandhi Jayanti',date:'2025-10-02',cat:'national',state:'All India',desc:'Birth anniversary of Mahatma Gandhi, the Father of the Nation. A national holiday and day of non-violence.',importance:5},
+  {id:'n21',name:'Children\'s Day',date:'2025-11-14',cat:'national',state:'All India',desc:'Celebrated on the birthday of Pandit Jawaharlal Nehru, the first Prime Minister of India.',importance:3},
+  {id:'n22',name:'Constitution Day',date:'2025-11-26',cat:'national',state:'All India',desc:'Also known as Samvidhan Diwas, commemorates the adoption of the Constitution of India in 1949.',importance:4},
+  {id:'n23',name:'Christmas Day',date:'2025-12-25',cat:'festival',state:'All India',desc:'Celebrates the birth of Jesus Christ, observed by Christians worldwide.',importance:5},
+  {id:'n24',name:'Human Rights Day',date:'2025-12-10',cat:'event',state:'All India',desc:'Observed every year on the day the UN General Assembly adopted the Universal Declaration of Human Rights.',importance:3},
+  // TELANGANA HOLIDAYS
+  {id:'t1',name:'Telangana Formation Day',date:'2025-06-02',cat:'telangana',state:'Telangana',desc:'Commemorates the formation of Telangana as the 29th state of India on June 2, 2014.',importance:5},
+  {id:'t2',name:'Sankranti',date:'2025-01-14',cat:'telangana',state:'Telangana',desc:'The harvest festival of Telangana celebrated over four days — Bhogi, Sankranti, Kanuma, and Mukkanuma.',importance:5},
+  {id:'t3',name:'Ugadi',date:'2025-03-30',cat:'telangana',state:'Telangana',desc:'Telugu New Year, one of the most important festivals in Telangana and Andhra Pradesh.',importance:5},
+  {id:'t4',name:'Bonalu',date:'2025-07-13',cat:'telangana',state:'Telangana',desc:'A Hindu festival of Telangana, celebrated as a thanksgiving to Goddess Mahakali.',importance:5},
+  {id:'t5',name:'Bathukamma',date:'2025-10-02',cat:'telangana',state:'Telangana',desc:'A floral festival of Telangana dedicated to Goddess Gauri. Women arrange flowers in beautiful stacks.',importance:5},
+  {id:'t6',name:'Sammakka Saralamma Jatara',date:'2025-02-12',cat:'telangana',state:'Telangana',desc:'One of the largest tribal festivals in the world, held in Medaram, Mulugu district of Telangana.',importance:5},
+  {id:'t7',name:'Sri Rama Navami',date:'2025-04-06',cat:'telangana',state:'Telangana',desc:'Birth anniversary of Lord Rama, widely celebrated in Telangana with processions.',importance:4},
+  {id:'t8',name:'Maha Shivaratri',date:'2025-02-26',cat:'telangana',state:'Telangana',desc:'A major Hindu festival dedicated to Lord Shiva, observed with fasting and night-long vigils.',importance:5},
+  {id:'t9',name:'Vinayaka Chavithi',date:'2025-08-27',cat:'telangana',state:'Telangana',desc:'Ganesh Chaturthi — celebrates the birth of Lord Ganesha. Observed grandly in Telangana.',importance:5},
+  {id:'t10',name:'Navratri',date:'2025-09-22',cat:'telangana',state:'Telangana',desc:'Nine nights of worship dedicated to Goddess Durga, ending with Vijaya Dashami (Dasara).',importance:5},
+  {id:'t11',name:'Dasara / Vijaya Dashami',date:'2025-10-02',cat:'telangana',state:'Telangana',desc:'Celebrates the victory of good over evil. Widely celebrated in Telangana with processions.',importance:5},
+  {id:'t12',name:'Deepavali',date:'2025-10-20',cat:'telangana',state:'Telangana',desc:'The festival of lights, one of the most popular and celebrated festivals in Telangana.',importance:5},
+  {id:'t13',name:'Karthika Pournami',date:'2025-11-05',cat:'telangana',state:'Telangana',desc:'An important Hindu festival celebrated on the full moon day of the Karthika month.',importance:4},
+  {id:'t14',name:'Varalakshmi Vratham',date:'2025-08-01',cat:'telangana',state:'Telangana',desc:'A puja performed by women for the well-being of their families, seeking blessings of Goddess Lakshmi.',importance:4},
+  // RELIGIOUS / NATIONAL
+  {id:'r1',name:'Eid-ul-Fitr',date:'2025-03-31',cat:'festival',state:'All India',desc:'Islamic festival marking the end of Ramzan, the holy month of fasting.',importance:5},
+  {id:'r2',name:'Bakrid / Eid-ul-Adha',date:'2025-06-07',cat:'festival',state:'All India',desc:'Islamic festival of sacrifice, commemorating Ibrahim\'s willingness to sacrifice his son.',importance:5},
+  {id:'r3',name:'Milad-un-Nabi',date:'2025-09-05',cat:'festival',state:'All India',desc:'Celebrates the birthday of Prophet Muhammad, observed with prayers and charity.',importance:4},
+  {id:'r4',name:'Muharram',date:'2025-07-06',cat:'festival',state:'All India',desc:'The first month of the Islamic calendar; mourning processions are held for Imam Hussain.',importance:4},
+  {id:'r5',name:'Guru Nanak Jayanti',date:'2025-11-05',cat:'festival',state:'All India',desc:'Celebrates the birthday of Guru Nanak Dev Ji, the founder of Sikhism.',importance:5},
+  {id:'r6',name:'Dussehra',date:'2025-10-02',cat:'festival',state:'All India',desc:'Celebrates the victory of Lord Rama over Ravana and Goddess Durga over Mahishasur.',importance:5},
+  // IMPORTANT DAYS
+  {id:'e1',name:'Women\'s Day',date:'2025-03-08',cat:'event',state:'All India',desc:'International Women\'s Day celebrates the social, economic, cultural, and political achievements of women.',importance:3},
+  {id:'e2',name:'Earth Day',date:'2025-04-22',cat:'event',state:'All India',desc:'An annual event on April 22 to demonstrate support for environmental protection.',importance:3},
+  {id:'e3',name:'Doctors\' Day',date:'2025-07-01',cat:'event',state:'All India',desc:'Celebrated on Dr. Bidhan Chandra Roy\'s birth and death anniversary to honor medical professionals.',importance:2},
+  {id:'e4',name:'Engineers\' Day',date:'2025-09-15',cat:'event',state:'All India',desc:'Celebrated on the birthday of Sir M. Visvesvaraya, one of India\'s greatest engineers.',importance:2},
+  {id:'e5',name:'Literacy Day',date:'2025-09-08',cat:'event',state:'All India',desc:'International Literacy Day emphasizes the importance of literacy to individuals, communities and societies.',importance:2},
+  // BANK HOLIDAYS
+  {id:'b1',name:'Bank Holiday — New Year',date:'2025-01-01',cat:'bank',state:'All India',desc:'Banks remain closed on New Year\'s Day.',importance:2},
+  {id:'b2',name:'Bank Holiday — Republic Day',date:'2025-01-26',cat:'bank',state:'All India',desc:'Banks remain closed on Republic Day.',importance:2},
+  {id:'b3',name:'Bank Holiday — Independence Day',date:'2025-08-15',cat:'bank',state:'All India',desc:'Banks remain closed on Independence Day.',importance:2},
+  // ── EXTENDED TELANGANA / TELUGU HOLIDAYS ──────────────────────────────────
+  // Sankranti 4-day series
+  {id:'tg1',name:'Bhogi (Sankranti Day 1)',date:'2025-01-13',cat:'telugu',state:'Telangana',desc:'First day of Sankranti — old things are burnt in a bonfire signifying discarding the old and welcoming the new.',importance:4},
+  {id:'tg2',name:'Sankranti / Makar Sankranti',date:'2025-01-14',cat:'telugu',state:'Telangana',desc:'Harvest festival; kite-flying, rangoli, Pongal cooked with new rice, cattle are worshipped.',importance:5},
+  {id:'tg3',name:'Kanuma',date:'2025-01-15',cat:'telugu',state:'Telangana',desc:'Third day of Sankranti — thanksgiving to cattle and farm animals. Cock-fights are a tradition.',importance:4},
+  {id:'tg4',name:'Mukkanuma',date:'2025-01-16',cat:'telugu',state:'Telangana',desc:'Fourth and final day of Sankranti celebrations with family feasts and games.',importance:3},
+  // Ugadi series
+  {id:'tg5',name:'Ugadi',date:'2025-03-30',cat:'telugu',state:'Telangana',desc:'Telugu & Kannada New Year. Ugadi pachadi (six-taste dish) symbolises life\'s varied experiences.',importance:5},
+  {id:'tg6',name:'Ugadi Pachadi Preparation',date:'2025-03-30',cat:'telugu',state:'Telangana',desc:'Cultural tradition of making Ugadi Pachadi with neem buds, jaggery, tamarind, mango, chilli and salt.',importance:3},
+  {id:'tg7',name:'Panchangam Sravanam',date:'2025-03-30',cat:'telugu',state:'Telangana',desc:'Recitation of the annual Telugu almanac (Panchangam) on Ugadi day at temples across Telangana.',importance:3},
+  // Srirama Navami
+  {id:'tg8',name:'Sri Rama Navami',date:'2025-04-06',cat:'telugu',state:'Telangana',desc:'Rama Navami — birth of Lord Rama celebrated with Kalyanotsavam (symbolic celestial wedding) at temples.',importance:5},
+  {id:'tg9',name:'Sitarama Kalyanam',date:'2025-04-06',cat:'telugu',state:'Telangana',desc:'Reenactment of the divine wedding of Sita and Rama at Bhadrachalam temple — a major Telangana event.',importance:5},
+  // Hanuman Jayanti variants
+  {id:'tg10',name:'Hanuman Jayanti',date:'2025-04-12',cat:'telugu',state:'Telangana',desc:'Celebrated with Sundarakanda parayanam (recitation) and special pujas at Hanuman temples across Telangana.',importance:4},
+  // Akshaya Tritiya
+  {id:'tg11',name:'Akshaya Tritiya',date:'2025-04-30',cat:'telugu',state:'Telangana',desc:'Auspicious day for new beginnings, gold purchases, and annadanam (charity of food) in Telangana.',importance:4},
+  // Bonalu series
+  {id:'tg12',name:'Bonalu — Golconda',date:'2025-07-06',cat:'telugu',state:'Telangana',desc:'First Bonalu of the season at Golconda Fort — offerings of food pots (bona) to Goddess Mahakali.',importance:5},
+  {id:'tg13',name:'Bonalu — Ujjaini Mahakali',date:'2025-07-13',cat:'telugu',state:'Telangana',desc:'Main Bonalu at Secunderabad Ujjaini Mahakali temple — the largest gathering of the Bonalu season.',importance:5},
+  {id:'tg14',name:'Bonalu — Old City Hyderabad',date:'2025-07-20',cat:'telugu',state:'Telangana',desc:'Bonalu in Old City Hyderabad at Lal Darwaza Mahakali temple with Ghattam procession.',importance:5},
+  {id:'tg15',name:'Bonalu — Rangam Procession',date:'2025-07-20',cat:'telugu',state:'Telangana',desc:'Rangam — a sacred oracle ceremony performed at Bonalu where a possessed woman predicts the future.',importance:4},
+  // Varalakshmi Vratham
+  {id:'tg16',name:'Varalakshmi Vratham',date:'2025-08-01',cat:'telugu',state:'Telangana',desc:'Women perform this puja the Friday before Shravan Pournami for the prosperity of the family.',importance:4},
+  // Nagula Chavithi
+  {id:'tg17',name:'Nagula Chavithi',date:'2025-10-28',cat:'telugu',state:'Telangana',desc:'Day of snake worship. Women fast and offer milk at snake anthills (puttalu) for family well-being.',importance:4},
+  // Karthika Masam
+  {id:'tg18',name:'Karthika Masam Begins',date:'2025-10-29',cat:'telugu',state:'Telangana',desc:'Holy month of Karthika dedicated to Lord Shiva and Vishnu. Devotees light lamps at temples daily.',importance:4},
+  {id:'tg19',name:'Karthika Somavar (1st Monday)',date:'2025-11-03',cat:'telugu',state:'Telangana',desc:'First Monday of Karthika month — Shiva temples are especially thronged with devotees.',importance:3},
+  {id:'tg20',name:'Karthika Pournami',date:'2025-11-05',cat:'telugu',state:'Telangana',desc:'Full moon of Karthika — Kartika Deepam festival; lamps lit on hilltops and rivers. Sacred bathing.',importance:5},
+  // Bathukamma
+  {id:'tg21',name:'Engili Pula Bathukamma',date:'2025-09-24',cat:'telugu',state:'Telangana',desc:'First day of Bathukamma festival — women begin flower arrangement with tangedu and gunugu flowers.',importance:4},
+  {id:'tg22',name:'Saddula Bathukamma (Grand Finale)',date:'2025-10-02',cat:'telugu',state:'Telangana',desc:'Last and grandest day of Bathukamma — flower stacks are immersed in water bodies with songs and dances.',importance:5},
+  // Dasara
+  {id:'tg23',name:'Dasara / Vijaya Dashami',date:'2025-10-02',cat:'telugu',state:'Telangana',desc:'Victory of good over evil. Saraswati puja, Ayudha puja, weapon and vehicle worship.',importance:5},
+  {id:'tg24',name:'Ayudha Puja (Tools Worship)',date:'2025-10-01',cat:'telugu',state:'Telangana',desc:'Day before Dasara — vehicles, machines, tools and books are worshipped with flowers and kumkum.',importance:4},
+  {id:'tg25',name:'Saraswati Puja',date:'2025-09-30',cat:'telugu',state:'Telangana',desc:'Books and musical instruments are placed before Goddess Saraswati for blessings during Navratri.',importance:4},
+  // Deepavali
+  {id:'tg26',name:'Naraka Chaturdashi (Choti Diwali)',date:'2025-10-19',cat:'telugu',state:'Telangana',desc:'Day before Diwali — early morning oil bath (abhyanga snanam) tradition specific to Telugu culture.',importance:4},
+  {id:'tg27',name:'Deepavali / Diwali',date:'2025-10-20',cat:'telugu',state:'Telangana',desc:'Festival of lights — firecrackers, sweets like chegodilu, murukku, and lamps lit throughout the night.',importance:5},
+  {id:'tg28',name:'Bali Padyami',date:'2025-10-21',cat:'telugu',state:'Telangana',desc:'Day after Diwali — King Bali\'s visit to earth is celebrated. New clothes worn and sweets shared.',importance:3},
+  // Ekadashi fasts (major ones)
+  {id:'tg29',name:'Vaikunta Ekadashi',date:'2025-01-10',cat:'telugu',state:'Telangana',desc:'The most sacred Ekadashi — Vaikunta Dwaram (gates of heaven) opens. Fasting and night-long prayers at Vishnu temples.',importance:5},
+  {id:'tg30',name:'Nirjala Ekadashi',date:'2025-06-06',cat:'telugu',state:'Telangana',desc:'Strictest Ekadashi fast observed without even water, said to equal all 24 annual Ekadashi fasts.',importance:4},
+  {id:'tg31',name:'Kartika Ekadashi (Prabodhini)',date:'2025-11-01',cat:'telugu',state:'Telangana',desc:'Lord Vishnu wakes from Yoga Nidra — auspicious for weddings and festivals to begin again.',importance:4},
+  // Vinayaka
+  {id:'tg32',name:'Vinayaka Chavithi',date:'2025-08-27',cat:'telugu',state:'Telangana',desc:'10-day Ganesh Chaturthi festival — Ganesha idols installed at homes and pandals across Telangana.',importance:5},
+  {id:'tg33',name:'Ganesh Nimajjanam (Immersion)',date:'2025-09-05',cat:'telugu',state:'Telangana',desc:'Grand Ganesh procession and immersion in Hussain Sagar Lake, Hyderabad — a massive public event.',importance:5},
+  // Sammakka Saralamma
+  {id:'tg34',name:'Sammakka Saralamma Jatara',date:'2025-02-12',cat:'telugu',state:'Telangana',desc:'Biennial mega tribal festival at Medaram — one of the world\'s largest religious gatherings.',importance:5},
+  // Maha Shivaratri
+  {id:'tg35',name:'Maha Shivaratri',date:'2025-02-26',cat:'telugu',state:'Telangana',desc:'Night-long vigil, Abhishekam and fasting dedicated to Lord Shiva across Telangana temples.',importance:5},
+  // Navaratri
+  {id:'tg36',name:'Sharadiya Navaratri Begins',date:'2025-09-22',cat:'telugu',state:'Telangana',desc:'Nine nights of Goddess Durga worship — each night a different form of Devi is worshipped.',importance:5},
+  {id:'tg37',name:'Durga Ashtami',date:'2025-10-01',cat:'telugu',state:'Telangana',desc:'Eighth day of Navaratri — Durgashtami; special Kumkuma Puja at Durga temples.',importance:4},
+  // Sravana Masam
+  {id:'tg38',name:'Sravana Masam Begins',date:'2025-08-01',cat:'telugu',state:'Telangana',desc:'Holy month — Mondays dedicated to Shiva (Sravana Somavar), Fridays to Lakshmi Devi.',importance:4},
+  {id:'tg39',name:'Sravana Somavar (Shiva Monday)',date:'2025-08-04',cat:'telugu',state:'Telangana',desc:'First Monday of Sravana — special abhishekam at Shiva temples; women fast for husbands.',importance:3},
+  {id:'tg40',name:'Mangala Gowri Vratam',date:'2025-08-05',cat:'telugu',state:'Telangana',desc:'Every Tuesday of Sravana month — newly married women worship Goddess Gowri for marital bliss.',importance:3},
+  // Raksha Bandhan / Avani Avittam
+  {id:'tg41',name:'Avani Avittam (Upakarma)',date:'2025-08-09',cat:'telugu',state:'Telangana',desc:'Sacred thread renewal ceremony (Yagnopavita Dharanam) by Brahmin men during Sravana Pournami.',importance:4},
+  // Janmashtami
+  {id:'tg42',name:'Sri Krishna Janmashtami',date:'2025-08-16',cat:'telugu',state:'Telangana',desc:'Midnight birth celebration of Lord Krishna. Dahi Handi, Uriyadi events held across Telangana.',importance:5},
+  // Telugu Language Day
+  {id:'tg43',name:'Telugu Language Day',date:'2025-08-29',cat:'telugu',state:'Telangana',desc:'Celebrated on the birthday of Gidugu Rammurthy — honoring the Telugu language and its rich literature.',importance:4},
+  // Telangana Formation Day
+  {id:'tg44',name:'Telangana Formation Day',date:'2025-06-02',cat:'telugu',state:'Telangana',desc:'Statehood Day of Telangana (2014) — celebrated with state events, CM address, and cultural programs.',importance:5},
+  // Nuakhai / Harvest
+  {id:'tg45',name:'Adi Perukku',date:'2025-08-03',cat:'telugu',state:'Telangana',desc:'Celebration of rivers and water — women float offerings in rivers; observed in parts of Telangana.',importance:3},
+  // Important Telugu cultural days
+  {id:'tg46',name:'Kavi Sammelanam (Poets\' Meet)',date:'2025-11-01',cat:'telugu',state:'Telangana',desc:'State-level Telugu poetry and literary events held on Telangana Statehood adjacent dates.',importance:2},
+  {id:'tg47',name:'Nandyala Krishnayya Utsavalu',date:'2025-03-15',cat:'telugu',state:'Telangana',desc:'Cultural programme celebrating folk arts and Kuchipudi dance in Hyderabad.',importance:2},
+  {id:'tg48',name:'Hyderabad Literary Festival',date:'2025-02-07',cat:'telugu',state:'Telangana',desc:'Annual literary festival in Hyderabad celebrating Telugu and Urdu literature, art and ideas.',importance:3},
+  // Atla Taddi
+  {id:'tg49',name:'Atla Taddi',date:'2025-10-18',cat:'telugu',state:'Telangana',desc:'Fasting and prayers by unmarried women for a good husband; observed two days before Diwali.',importance:4},
+  // Mutyalamma / village goddesses
+  {id:'tg50',name:'Mutyalamma Jaatara',date:'2025-04-20',cat:'telugu',state:'Telangana',desc:'Village goddess festival held at many localities in Telangana with processions and offerings.',importance:3},
+  {id:'tg51',name:'Pochamma Jatara',date:'2025-05-18',cat:'telugu',state:'Telangana',desc:'Festival for Pochamma (folk deity of the village) — observed across villages of Telangana.',importance:3},
+  {id:'tg52',name:'Maisamma Jatara',date:'2025-06-22',cat:'telugu',state:'Telangana',desc:'Celebration of Maisamma, a popular folk deity of Telangana, with community processions.',importance:3},
+  // Pongal / Sankranti variants
+  {id:'tg53',name:'Pedda Panduga (Big Festival) Sankranti',date:'2025-01-14',cat:'telugu',state:'Telangana',desc:'Sankranti is called \'Pedda Panduga\' (Great Festival) in Telangana — extended family reunions.',importance:5},
+  // Vijayadasami
+  {id:'tg54',name:'Vidyarambham on Vijayadasami',date:'2025-10-02',cat:'telugu',state:'Telangana',desc:'Auspicious day for children to start education — first letters written on rice or sand.',importance:4},
+  // Ugadi New Year events
+  {id:'tg55',name:'Telugu New Year (Ugadi) Cultural Events',date:'2025-03-30',cat:'telugu',state:'Telangana',desc:'State-wide cultural programmes, kavi sammelanams, and Ugadi Puraskaralu (awards) given by government.',importance:4},
+  // Ratha Saptami
+  {id:'tg56',name:'Ratha Saptami',date:'2025-02-05',cat:'telugu',state:'Telangana',desc:'Surya (Sun God) festival — people place jilledu (Indian gooseberry) leaves on head during bath for health.',importance:3},
+  // Bhishma Ekadashi
+  {id:'tg57',name:'Bhishma Ekadashi',date:'2025-02-08',cat:'telugu',state:'Telangana',desc:'Shukla Ekadashi of Magha month — Bhishma Panchaka vrata ends; very sacred in Vaishnavite tradition.',importance:3},
+  // Shivaratri minor
+  {id:'tg58',name:'Masa Shivaratri (Monthly)',date:'2025-03-11',cat:'telugu',state:'Telangana',desc:'Monthly Shivaratri (Chaturdashi) fasting — devotees of Shiva fast every month on this day.',importance:2},
+  // Naga Panchami
+  {id:'tg59',name:'Naga Panchami',date:'2025-07-27',cat:'telugu',state:'Telangana',desc:'Snake worship festival — milk offered to snakes and at snake temples for family protection.',importance:4},
+  // Haritalika Teej
+  {id:'tg60',name:'Haritalika Teej',date:'2025-08-26',cat:'telugu',state:'Telangana',desc:'Observed by women a day before Ganesh Chaturthi — fasting and prayer to Goddess Parvati for husband\'s long life.',importance:3},
+  // Onam in hyderabad
+  {id:'tg61',name:'Onam (Hyderabad Celebrations)',date:'2025-09-07',cat:'telugu',state:'Telangana',desc:'Kerala harvest festival celebrated by the large Malayali community in Hyderabad with pookalam and sadhya.',importance:3},
+  // Dasara Procession
+  {id:'tg62',name:'Khammam Dasara Procession',date:'2025-10-02',cat:'telugu',state:'Telangana',desc:'Famous Dasara procession in Khammam city — one of the biggest celebrations in Telangana.',importance:4},
+  // Karthika Vanavasa
+  {id:'tg63',name:'Karthika Vanavasa Ends',date:'2025-11-29',cat:'telugu',state:'Telangana',desc:'End of the Karthika month of austerities — final day of temple lamp lighting.',importance:3},
+  // Dhanteras
+  {id:'tg64',name:'Dhanteras / Dhana Trayodashi',date:'2025-10-18',cat:'telugu',state:'Telangana',desc:'Two days before Diwali — purchase of new utensils, gold and silver considered auspicious.',importance:4},
+];
+
+/* ============================================================
+   SPECIAL OCCASIONS (all years — calculated dynamically)
+   Mother's Day = 2nd Sunday May | Father's Day = 3rd Sunday June
+   Valentine's Day, etc. are fixed
+   ============================================================ */
+function getNthWeekday(year, month, weekday, n) {
+  // month: 0-indexed. weekday: 0=Sun. n: 1-based
+  let count = 0;
+  for (let d = 1; d <= 31; d++) {
+    const dt = new Date(year, month, d);
+    if (dt.getMonth() !== month) break;
+    if (dt.getDay() === weekday) {
+      count++;
+      if (count === n) return dt;
+    }
+  }
+}
+function fmtD(dt) {
+  return `${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,'0')}-${String(dt.getDate()).padStart(2,'0')}`;
+}
+function buildSpecialOccasions(year) {
+  const mothersDay = getNthWeekday(year, 4, 0, 2); // 2nd Sun May
+  const fathersDay = getNthWeekday(year, 5, 0, 3); // 3rd Sun June
+  const y = year;
+  return [
+    {id:`sp_vday_${y}`,name:"Valentine's Day",date:`${y}-02-14`,cat:'event',state:'All India',desc:'Day celebrating love and affection between intimate companions.',importance:2},
+    {id:`sp_wwd_${y}`,name:"World Water Day",date:`${y}-03-22`,cat:'event',state:'All India',desc:'UN observance focusing on the importance of freshwater.',importance:2},
+    {id:`sp_md_${y}`,name:"Mother's Day",date:fmtD(mothersDay),cat:'event',state:'All India',desc:"Celebrated on the 2nd Sunday of May to honor mothers and motherhood.",importance:4},
+    {id:`sp_fd_${y}`,name:"Father's Day",date:fmtD(fathersDay),cat:'event',state:'All India',desc:"Celebrated on the 3rd Sunday of June to honor fathers and fatherhood.",importance:4},
+    {id:`sp_env_${y}`,name:"World Environment Day",date:`${y}-06-05`,cat:'event',state:'All India',desc:'Principal UN day for encouraging awareness and action for environmental protection.',importance:3},
+    {id:`sp_yoga_${y}`,name:"International Yoga Day",date:`${y}-06-21`,cat:'event',state:'All India',desc:'An initiative by India to raise awareness of the benefits of yoga.',importance:3},
+    {id:`sp_td_${y}`,name:"Teachers' Day",date:`${y}-09-05`,cat:'national',state:'All India',desc:'Celebrated on the birthday of Dr. Sarvepalli Radhakrishnan to honor teachers.',importance:3},
+    {id:`sp_eng_${y}`,name:"Engineers' Day",date:`${y}-09-15`,cat:'event',state:'All India',desc:'Celebrated on the birthday of Sir M. Visvesvaraya.',importance:2},
+    {id:`sp_ld_${y}`,name:"Literacy Day",date:`${y}-09-08`,cat:'event',state:'All India',desc:'International Literacy Day emphasizes the importance of literacy.',importance:2},
+    {id:`sp_cd_${y}`,name:"World Children's Day",date:`${y}-11-20`,cat:'event',state:'All India',desc:'Promoted by UNICEF since 1954 as a day for children worldwide.',importance:2},
+    {id:`sp_hrd_${y}`,name:"Human Rights Day",date:`${y}-12-10`,cat:'event',state:'All India',desc:'Observed when the UN General Assembly adopted the Universal Declaration of Human Rights.',importance:3},
+    {id:`sp_wed_${y}`,name:"Women's Day",date:`${y}-03-08`,cat:'event',state:'All India',desc:"International Women's Day celebrating the social, economic, cultural and political achievements of women.",importance:3},
+    {id:`sp_earth_${y}`,name:"Earth Day",date:`${y}-04-22`,cat:'event',state:'All India',desc:'An annual event on April 22 to demonstrate support for environmental protection.',importance:3},
+    {id:`sp_doc_${y}`,name:"Doctors' Day",date:`${y}-07-01`,cat:'event',state:'All India',desc:"Celebrated on Dr. Bidhan Chandra Roy's birth and death anniversary to honor medical professionals.",importance:2},
+    {id:`sp_lab_${y}`,name:"Labour Day",date:`${y}-05-01`,cat:'national',state:'All India',desc:"International Workers' Day.",importance:3},
+    {id:`sp_press_${y}`,name:"World Press Freedom Day",date:`${y}-05-03`,cat:'event',state:'All India',desc:'UNESCO annual day celebrating the fundamental principles of press freedom.',importance:2},
+    {id:`sp_nyd_${y}`,name:"National Youth Day",date:`${y}-01-12`,cat:'national',state:'All India',desc:"Celebrated on the birthday of Swami Vivekananda to honor the youth of India.",importance:2},
+    {id:`sp_army_${y}`,name:"Army Day",date:`${y}-01-15`,cat:'national',state:'All India',desc:'Celebrated to honor the Indian Army.',importance:2},
+    {id:`sp_sci_${y}`,name:"National Science Day",date:`${y}-02-28`,cat:'national',state:'All India',desc:'Marks the discovery of the Raman Effect by Sir C.V. Raman.',importance:2},
+    {id:`sp_mar_${y}`,name:"Martyrs' Day",date:`${y}-01-30`,cat:'national',state:'All India',desc:'Commemorates the assassination of Mahatma Gandhi.',importance:3},
+    {id:`sp_const_${y}`,name:"Constitution Day",date:`${y}-11-26`,cat:'national',state:'All India',desc:'Also known as Samvidhan Diwas — commemorates the adoption of the Constitution in 1949.',importance:4},
+    {id:`sp_chil_${y}`,name:"Children's Day",date:`${y}-11-14`,cat:'national',state:'All India',desc:"Celebrated on the birthday of Pandit Jawaharlal Nehru, India's first PM.",importance:3},
+    {id:`sp_gl_${y}`,name:"World Teachers' Day",date:`${y}-10-05`,cat:'event',state:'All India',desc:'UNESCO day dedicated to appreciating, assessing and improving the educators of the world.',importance:2},
+    {id:`sp_food_${y}`,name:"World Food Day",date:`${y}-10-16`,cat:'event',state:'All India',desc:'International day dedicated to tackling global hunger, observed by the FAO.',importance:2},
+    {id:`sp_mental_${y}`,name:"World Mental Health Day",date:`${y}-10-10`,cat:'event',state:'All India',desc:'International day for global mental health education, awareness and advocacy.',importance:3},
+    {id:`sp_sib_${y}`,name:"Siblings' Day",date:`${y}-04-10`,cat:'event',state:'All India',desc:'Celebrates the bond between siblings.',importance:2},
+    {id:`sp_friend_${y}`,name:"Friendship Day",date:fmtD(getNthWeekday(year, 7, 0, 1)),cat:'event',state:'All India',desc:'Celebrates friendship — marked on the first Sunday of August in India.',importance:3},
+  ];
+}
+
+/* ============================================================
+   2026 HOLIDAYS
+   ============================================================ */
+const HOLIDAYS_2026 = [
+  // NATIONAL
+  {id:'26n1',name:"New Year's Day",date:'2026-01-01',cat:'national',state:'All India',desc:'First day of the Gregorian calendar year.',importance:3},
+  {id:'26n4',name:"Republic Day",date:'2026-01-26',cat:'national',state:'All India',desc:'Marks the date when the Constitution of India came into effect in 1950.',importance:5},
+  {id:'26n7',name:"Holi",date:'2026-03-03',cat:'festival',state:'All India',desc:'The festival of colors celebrating spring and victory of good over evil.',importance:5},
+  {id:'26n8',name:"Good Friday",date:'2026-04-03',cat:'festival',state:'All India',desc:'Commemorates the crucifixion of Jesus Christ.',importance:4},
+  {id:'26n9',name:"Easter Sunday",date:'2026-04-05',cat:'festival',state:'All India',desc:'Celebrates the resurrection of Jesus Christ.',importance:4},
+  {id:'26n10',name:"Ambedkar Jayanti",date:'2026-04-14',cat:'national',state:'All India',desc:'Birth anniversary of Dr. B.R. Ambedkar, father of the Indian Constitution.',importance:5},
+  {id:'26n11',name:"Rama Navami",date:'2026-03-27',cat:'festival',state:'All India',desc:'Hindu festival celebrating the birth of Lord Rama.',importance:4},
+  {id:'26n12',name:"Hanuman Jayanti",date:'2026-04-01',cat:'festival',state:'All India',desc:'Celebrates the birth of Lord Hanuman.',importance:4},
+  {id:'26n16',name:"Independence Day",date:'2026-08-15',cat:'national',state:'All India',desc:"Marks India's independence from British colonial rule in 1947.",importance:5},
+  {id:'26n17',name:"Raksha Bandhan",date:'2026-08-29',cat:'festival',state:'All India',desc:'Festival celebrating the bond of love between brothers and sisters.',importance:4},
+  {id:'26n18',name:"Janmashtami",date:'2026-08-23',cat:'festival',state:'All India',desc:'Hindu festival celebrating the birth of Lord Krishna.',importance:4},
+  {id:'26n20',name:"Gandhi Jayanti",date:'2026-10-02',cat:'national',state:'All India',desc:'Birth anniversary of Mahatma Gandhi, the Father of the Nation.',importance:5},
+  {id:'26n22',name:"Dussehra",date:'2026-10-20',cat:'festival',state:'All India',desc:'Celebrates the victory of Lord Rama over Ravana.',importance:5},
+  {id:'26n23',name:"Diwali",date:'2026-11-08',cat:'festival',state:'All India',desc:'The festival of lights.',importance:5},
+  {id:'26n24',name:"Christmas Day",date:'2026-12-25',cat:'festival',state:'All India',desc:'Celebrates the birth of Jesus Christ.',importance:5},
+  {id:'26n25',name:"Eid-ul-Fitr",date:'2026-03-20',cat:'festival',state:'All India',desc:'Islamic festival marking the end of Ramzan.',importance:5},
+  {id:'26n26',name:"Bakrid / Eid-ul-Adha",date:'2026-05-27',cat:'festival',state:'All India',desc:'Islamic festival of sacrifice.',importance:5},
+  {id:'26n27',name:"Muharram",date:'2026-06-26',cat:'festival',state:'All India',desc:'First month of the Islamic calendar.',importance:4},
+  {id:'26n28',name:"Milad-un-Nabi",date:'2026-08-26',cat:'festival',state:'All India',desc:'Celebrates the birthday of Prophet Muhammad.',importance:4},
+  {id:'26n29',name:"Guru Nanak Jayanti",date:'2026-11-24',cat:'festival',state:'All India',desc:'Celebrates the birthday of Guru Nanak Dev Ji, founder of Sikhism.',importance:5},
+  // TELANGANA 2026
+  {id:'26t1',name:"Telangana Formation Day",date:'2026-06-02',cat:'telangana',state:'Telangana',desc:'Commemorates the formation of Telangana as the 29th state of India.',importance:5},
+  {id:'26t2',name:"Sankranti / Makar Sankranti",date:'2026-01-14',cat:'telangana',state:'Telangana',desc:'Harvest festival; kite-flying, rangoli, Pongal.',importance:5},
+  {id:'26tg1',name:"Bhogi (Sankranti Day 1)",date:'2026-01-13',cat:'telugu',state:'Telangana',desc:'First day of Sankranti — bonfires and celebration.',importance:4},
+  {id:'26tg2',name:"Kanuma",date:'2026-01-15',cat:'telugu',state:'Telangana',desc:'Third day of Sankranti — cattle worship.',importance:4},
+  {id:'26t3',name:"Ugadi",date:'2026-03-19',cat:'telangana',state:'Telangana',desc:'Telugu New Year.',importance:5},
+  {id:'26tg5',name:"Ugadi (Telugu New Year)",date:'2026-03-19',cat:'telugu',state:'Telangana',desc:'Telugu & Kannada New Year — Ugadi Pachadi tradition.',importance:5},
+  {id:'26t8',name:"Maha Shivaratri",date:'2026-02-15',cat:'telangana',state:'Telangana',desc:'Major Hindu festival dedicated to Lord Shiva.',importance:5},
+  {id:'26t9',name:"Vinayaka Chavithi",date:'2026-09-14',cat:'telangana',state:'Telangana',desc:'Ganesh Chaturthi — celebrates the birth of Lord Ganesha.',importance:5},
+  {id:'26tg32',name:"Ganesh Nimajjanam (Immersion)",date:'2026-09-24',cat:'telugu',state:'Telangana',desc:'Grand Ganesh procession and immersion in Hussain Sagar Lake.',importance:5},
+  {id:'26t10',name:"Navratri Begins",date:'2026-10-10',cat:'telangana',state:'Telangana',desc:'Nine nights of worship dedicated to Goddess Durga.',importance:5},
+  {id:'26t11',name:"Dasara / Vijaya Dashami",date:'2026-10-20',cat:'telangana',state:'Telangana',desc:'Celebrates the victory of good over evil.',importance:5},
+  {id:'26t12',name:"Deepavali",date:'2026-11-08',cat:'telangana',state:'Telangana',desc:'The festival of lights.',importance:5},
+  {id:'26t13',name:"Karthika Pournami",date:'2026-11-23',cat:'telangana',state:'Telangana',desc:'Full moon of Karthika — Kartika Deepam festival.',importance:4},
+  {id:'26tg12',name:"Bonalu — Golconda",date:'2026-06-28',cat:'telugu',state:'Telangana',desc:'First Bonalu of the season at Golconda Fort.',importance:5},
+  {id:'26tg13',name:"Bonalu — Ujjaini Mahakali",date:'2026-07-05',cat:'telugu',state:'Telangana',desc:'Main Bonalu at Secunderabad Ujjaini Mahakali temple.',importance:5},
+  {id:'26tg14',name:"Bonalu — Old City Hyderabad",date:'2026-07-12',cat:'telugu',state:'Telangana',desc:'Bonalu in Old City Hyderabad at Lal Darwaza.',importance:5},
+  {id:'26tg21',name:"Bathukamma Festival",date:'2026-10-07',cat:'telugu',state:'Telangana',desc:'Floral festival of Telangana dedicated to Goddess Gauri.',importance:5},
+  {id:'26tg22',name:"Saddula Bathukamma (Grand Finale)",date:'2026-10-17',cat:'telugu',state:'Telangana',desc:"Last and grandest day of Bathukamma.",importance:5},
+  {id:'26tg27',name:"Deepavali / Diwali",date:'2026-11-08',cat:'telugu',state:'Telangana',desc:'Festival of lights — firecrackers and lamps.',importance:5},
+  {id:'26tg26',name:"Naraka Chaturdashi (Choti Diwali)",date:'2026-11-07',cat:'telugu',state:'Telangana',desc:'Early morning oil bath (abhyanga snanam) tradition.',importance:4},
+  {id:'26tg64',name:"Dhanteras",date:'2026-11-06',cat:'telugu',state:'Telangana',desc:'Purchase of gold and silver considered auspicious.',importance:4},
+  {id:'26tg43',name:"Telugu Language Day",date:'2026-08-29',cat:'telugu',state:'Telangana',desc:'Celebrating the Telugu language on birthday of Gidugu Rammurthy.',importance:4},
+  {id:'26tg44',name:"Telangana Formation Day",date:'2026-06-02',cat:'telugu',state:'Telangana',desc:'Statehood Day of Telangana (2014).',importance:5},
+  {id:'26tg29',name:"Vaikunta Ekadashi",date:'2026-12-28',cat:'telugu',state:'Telangana',desc:'The most sacred Ekadashi — Vaikunta Dwaram opens.',importance:5},
+  {id:'26tg35',name:"Maha Shivaratri",date:'2026-02-15',cat:'telugu',state:'Telangana',desc:'Night-long vigil and Abhishekam at Shiva temples.',importance:5},
+  {id:'26tg42',name:"Sri Krishna Janmashtami",date:'2026-08-23',cat:'telugu',state:'Telangana',desc:'Midnight birth celebration of Lord Krishna.',importance:5},
+  {id:'26tg8',name:"Sri Rama Navami",date:'2026-03-27',cat:'telugu',state:'Telangana',desc:'Birth of Lord Rama — Kalyanotsavam at temples.',importance:5},
+  {id:'26tg9',name:"Sitarama Kalyanam",date:'2026-03-27',cat:'telugu',state:'Telangana',desc:'Divine wedding of Sita and Rama at Bhadrachalam.',importance:5},
+  {id:'26tg59',name:"Naga Panchami",date:'2026-08-17',cat:'telugu',state:'Telangana',desc:'Snake worship festival.',importance:4},
+  // BANK HOLIDAYS 2026
+  {id:'26b1',name:"Bank Holiday — New Year",date:'2026-01-01',cat:'bank',state:'All India',desc:"Banks remain closed on New Year's Day.",importance:2},
+  {id:'26b2',name:"Bank Holiday — Republic Day",date:'2026-01-26',cat:'bank',state:'All India',desc:'Banks remain closed on Republic Day.',importance:2},
+  {id:'26b3',name:"Bank Holiday — Independence Day",date:'2026-08-15',cat:'bank',state:'All India',desc:'Banks remain closed on Independence Day.',importance:2},
+];
+
+/* ============================================================
+   2027 HOLIDAYS
+   ============================================================ */
+const HOLIDAYS_2027 = [
+  // NATIONAL
+  {id:'27n1',name:"New Year's Day",date:'2027-01-01',cat:'national',state:'All India',desc:'First day of the Gregorian calendar year.',importance:3},
+  {id:'27n4',name:"Republic Day",date:'2027-01-26',cat:'national',state:'All India',desc:'Marks the date when the Constitution of India came into effect in 1950.',importance:5},
+  {id:'27n7',name:"Holi",date:'2027-03-22',cat:'festival',state:'All India',desc:'The festival of colors.',importance:5},
+  {id:'27n8',name:"Good Friday",date:'2027-03-26',cat:'festival',state:'All India',desc:'Commemorates the crucifixion of Jesus Christ.',importance:4},
+  {id:'27n9',name:"Easter Sunday",date:'2027-03-28',cat:'festival',state:'All India',desc:'Celebrates the resurrection of Jesus Christ.',importance:4},
+  {id:'27n10',name:"Ambedkar Jayanti",date:'2027-04-14',cat:'national',state:'All India',desc:'Birth anniversary of Dr. B.R. Ambedkar.',importance:5},
+  {id:'27n11',name:"Rama Navami",date:'2027-04-15',cat:'festival',state:'All India',desc:'Hindu festival celebrating the birth of Lord Rama.',importance:4},
+  {id:'27n12',name:"Hanuman Jayanti",date:'2027-04-21',cat:'festival',state:'All India',desc:'Celebrates the birth of Lord Hanuman.',importance:4},
+  {id:'27n16',name:"Independence Day",date:'2027-08-15',cat:'national',state:'All India',desc:"Marks India's independence from British colonial rule.",importance:5},
+  {id:'27n17',name:"Raksha Bandhan",date:'2027-08-19',cat:'festival',state:'All India',desc:'Festival celebrating brothers and sisters bond.',importance:4},
+  {id:'27n18',name:"Janmashtami",date:'2027-08-11',cat:'festival',state:'All India',desc:'Hindu festival celebrating the birth of Lord Krishna.',importance:4},
+  {id:'27n20',name:"Gandhi Jayanti",date:'2027-10-02',cat:'national',state:'All India',desc:'Birth anniversary of Mahatma Gandhi.',importance:5},
+  {id:'27n22',name:"Dussehra",date:'2027-10-10',cat:'festival',state:'All India',desc:'Celebrates the victory of Lord Rama over Ravana.',importance:5},
+  {id:'27n23',name:"Diwali",date:'2027-10-29',cat:'festival',state:'All India',desc:'The festival of lights.',importance:5},
+  {id:'27n24',name:"Christmas Day",date:'2027-12-25',cat:'festival',state:'All India',desc:'Celebrates the birth of Jesus Christ.',importance:5},
+  {id:'27n25',name:"Eid-ul-Fitr",date:'2027-03-09',cat:'festival',state:'All India',desc:'Islamic festival marking the end of Ramzan.',importance:5},
+  {id:'27n26',name:"Bakrid / Eid-ul-Adha",date:'2027-05-17',cat:'festival',state:'All India',desc:'Islamic festival of sacrifice.',importance:5},
+  {id:'27n27',name:"Muharram",date:'2027-06-15',cat:'festival',state:'All India',desc:'First month of the Islamic calendar.',importance:4},
+  {id:'27n28',name:"Milad-un-Nabi",date:'2027-08-14',cat:'festival',state:'All India',desc:"Celebrates the birthday of Prophet Muhammad.",importance:4},
+  {id:'27n29',name:"Guru Nanak Jayanti",date:'2027-11-13',cat:'festival',state:'All India',desc:'Celebrates the birthday of Guru Nanak Dev Ji.',importance:5},
+  // TELANGANA 2027
+  {id:'27t1',name:"Telangana Formation Day",date:'2027-06-02',cat:'telangana',state:'Telangana',desc:'Commemorates the formation of Telangana as the 29th state.',importance:5},
+  {id:'27t2',name:"Sankranti / Makar Sankranti",date:'2027-01-14',cat:'telangana',state:'Telangana',desc:'Harvest festival.',importance:5},
+  {id:'27tg1',name:"Bhogi (Sankranti Day 1)",date:'2027-01-13',cat:'telugu',state:'Telangana',desc:'First day of Sankranti.',importance:4},
+  {id:'27tg2',name:"Kanuma",date:'2027-01-15',cat:'telugu',state:'Telangana',desc:'Third day of Sankranti — cattle worship.',importance:4},
+  {id:'27t3',name:"Ugadi",date:'2027-04-07',cat:'telangana',state:'Telangana',desc:'Telugu New Year.',importance:5},
+  {id:'27tg5',name:"Ugadi (Telugu New Year)",date:'2027-04-07',cat:'telugu',state:'Telangana',desc:'Telugu & Kannada New Year.',importance:5},
+  {id:'27t8',name:"Maha Shivaratri",date:'2027-03-06',cat:'telangana',state:'Telangana',desc:'Major Hindu festival dedicated to Lord Shiva.',importance:5},
+  {id:'27t9',name:"Vinayaka Chavithi",date:'2027-09-02',cat:'telangana',state:'Telangana',desc:'Ganesh Chaturthi — celebrates the birth of Lord Ganesha.',importance:5},
+  {id:'27tg32',name:"Ganesh Nimajjanam (Immersion)",date:'2027-09-12',cat:'telugu',state:'Telangana',desc:'Grand Ganesh procession and immersion.',importance:5},
+  {id:'27t10',name:"Navratri Begins",date:'2027-09-29',cat:'telangana',state:'Telangana',desc:'Nine nights of worship dedicated to Goddess Durga.',importance:5},
+  {id:'27t11',name:"Dasara / Vijaya Dashami",date:'2027-10-09',cat:'telangana',state:'Telangana',desc:'Celebrates the victory of good over evil.',importance:5},
+  {id:'27t12',name:"Deepavali",date:'2027-10-29',cat:'telangana',state:'Telangana',desc:'The festival of lights.',importance:5},
+  {id:'27t13',name:"Karthika Pournami",date:'2027-11-12',cat:'telangana',state:'Telangana',desc:'Full moon of Karthika.',importance:4},
+  {id:'27tg12',name:"Bonalu — Golconda",date:'2027-07-18',cat:'telugu',state:'Telangana',desc:'First Bonalu of the season at Golconda Fort.',importance:5},
+  {id:'27tg13',name:"Bonalu — Ujjaini Mahakali",date:'2027-07-25',cat:'telugu',state:'Telangana',desc:'Main Bonalu at Secunderabad Ujjaini Mahakali temple.',importance:5},
+  {id:'27tg21',name:"Bathukamma Festival",date:'2027-09-27',cat:'telugu',state:'Telangana',desc:'Floral festival dedicated to Goddess Gauri.',importance:5},
+  {id:'27tg22',name:"Saddula Bathukamma (Grand Finale)",date:'2027-10-06',cat:'telugu',state:'Telangana',desc:'Last and grandest day of Bathukamma.',importance:5},
+  {id:'27tg27',name:"Deepavali / Diwali",date:'2027-10-29',cat:'telugu',state:'Telangana',desc:'Festival of lights.',importance:5},
+  {id:'27tg26',name:"Naraka Chaturdashi (Choti Diwali)",date:'2027-10-28',cat:'telugu',state:'Telangana',desc:'Early morning oil bath tradition.',importance:4},
+  {id:'27tg64',name:"Dhanteras",date:'2027-10-27',cat:'telugu',state:'Telangana',desc:'Purchase of gold and silver considered auspicious.',importance:4},
+  {id:'27tg43',name:"Telugu Language Day",date:'2027-08-29',cat:'telugu',state:'Telangana',desc:'Celebrating the Telugu language.',importance:4},
+  {id:'27tg44',name:"Telangana Formation Day",date:'2027-06-02',cat:'telugu',state:'Telangana',desc:'Statehood Day of Telangana.',importance:5},
+  {id:'27tg35',name:"Maha Shivaratri",date:'2027-03-06',cat:'telugu',state:'Telangana',desc:'Night-long vigil at Shiva temples.',importance:5},
+  {id:'27tg42',name:"Sri Krishna Janmashtami",date:'2027-08-11',cat:'telugu',state:'Telangana',desc:'Midnight birth celebration of Lord Krishna.',importance:5},
+  {id:'27tg8',name:"Sri Rama Navami",date:'2027-04-15',cat:'telugu',state:'Telangana',desc:'Birth of Lord Rama.',importance:5},
+  {id:'27tg59',name:"Naga Panchami",date:'2027-08-06',cat:'telugu',state:'Telangana',desc:'Snake worship festival.',importance:4},
+  // BANK HOLIDAYS 2027
+  {id:'27b1',name:"Bank Holiday — New Year",date:'2027-01-01',cat:'bank',state:'All India',desc:"Banks remain closed on New Year's Day.",importance:2},
+  {id:'27b2',name:"Bank Holiday — Republic Day",date:'2027-01-26',cat:'bank',state:'All India',desc:'Banks remain closed on Republic Day.',importance:2},
+  {id:'27b3',name:"Bank Holiday — Independence Day",date:'2027-08-15',cat:'bank',state:'All India',desc:'Banks remain closed on Independence Day.',importance:2},
+];
+
+/* ============================================================
+   STATE
+   ============================================================ */
+let state = {
+  currentPage: 'dashboard',
+  calYear: new Date().getFullYear(),
+  calMonth: new Date().getMonth(),
+  calView: 'month',
+  calFilter: 'all',
+  adminLoggedIn: false,
+  holidays: [...HOLIDAYS_2025, ...HOLIDAYS_2026, ...HOLIDAYS_2027,
+             ...buildSpecialOccasions(2025), ...buildSpecialOccasions(2026), ...buildSpecialOccasions(2027)],
+  upcomingShowAll: false,
+  listCatFilter: 'all',
+  editEventId: null
+};
+
+/* ============================================================
+   UTILS
+   ============================================================ */
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const MONTHS_SHORT = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const DAYS = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const today = new Date();
+today.setHours(0,0,0,0);
+
+function parseDate(s) {
+  const [y,m,d] = s.split('-').map(Number);
+  return new Date(y, m-1, d);
+}
+function formatDate(dt) {
+  return `${dt.getDate()} ${MONTHS_SHORT[dt.getMonth()]} ${dt.getFullYear()}`;
+}
+function daysBetween(d1, d2) {
+  return Math.round((d2 - d1) / 86400000);
+}
+function getCatColor(cat) {
+  return {national:'var(--red)',telangana:'var(--orange)',festival:'var(--green)',event:'var(--blue)',admin:'var(--purple)',bank:'var(--accent2)',telugu:'#007777',manual:'var(--purple)'}[cat] || 'var(--text3)';
+}
+function getCatBg(cat) {
+  return {national:'rgba(200,75,49,.12)',telangana:'rgba(212,97,10,.12)',festival:'rgba(45,122,79,.12)',event:'rgba(44,95,138,.12)',admin:'rgba(107,63,160,.12)',bank:'rgba(232,160,32,.12)',telugu:'rgba(0,128,128,.12)',manual:'rgba(107,63,160,.12)'}[cat] || 'var(--surface2)';
+}
+function catLabel(cat) {
+  return {national:'National',telangana:'Telangana',festival:'Festival',event:'Event',admin:'Custom',bank:'Bank',telugu:'Telugu',manual:'Manual'}[cat] || cat;
+}
+function loadAdminEvents() {
+  try { return JSON.parse(localStorage.getItem('adminEvents') || '[]'); } catch(e) { return []; }
+}
+function saveAdminEvents(ev) {
+  localStorage.setItem('adminEvents', JSON.stringify(ev));
+}
+function getAllHolidays() {
+  return [...state.holidays, ...loadAdminEvents(), ...loadManualHolidays()];
+}
+function getEventsForDate(dateStr) {
+  return getAllHolidays().filter(h => h.date === dateStr);
+}
+function getFilteredHolidays(cat='all') {
+  const all = getAllHolidays();
+  if (cat === 'all') return all;
+  return all.filter(h => h.cat === cat);
+}
+
+/* ============================================================
+   NAVIGATION
+   ============================================================ */
+function showPage(page, navEl) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-' + page).classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  if (navEl) navEl.classList.add('active');
+  state.currentPage = page;
+  const titles = {dashboard:'Dashboard',calendar:'Calendar',holidays:'All Holidays',stats:'Statistics'};
+  document.getElementById('pageTitle').textContent = titles[page] || page;
+  if (page === 'calendar') renderCalendar();
+  if (page === 'holidays') renderHolidayList();
+  if (page === 'stats') renderStats();
+  if (page === 'dashboard') renderDashboard();
+  // Close mobile sidebar
+  document.getElementById('sidebar').classList.remove('open');
+}
+function filterAndGo(cat) {
+  document.getElementById('listCatFilter').value = cat;
+  state.calFilter = cat;
+  showPage('holidays', null);
+  renderHolidayList();
+}
+
+/* ============================================================
+   CLOCK
+   ============================================================ */
+function updateClock() {
+  const now = new Date();
+  const h = String(now.getHours()).padStart(2,'0');
+  const m = String(now.getMinutes()).padStart(2,'0');
+  const s = String(now.getSeconds()).padStart(2,'0');
+  document.getElementById('clock').textContent = `${h}:${m}:${s}`;
+}
+setInterval(updateClock, 1000);
+updateClock();
+
+/* ============================================================
+   DASHBOARD
+   ============================================================ */
+function renderDashboard() {
+  const all = getAllHolidays();
+  const now = new Date(); now.setHours(0,0,0,0);
+  const upcoming = all.filter(h => {
+    const d = parseDate(h.date);
+    return d >= now;
+  });
+  const thisMonth = all.filter(h => {
+    const d = parseDate(h.date);
+    return d.getMonth() === now.getMonth() && d.getFullYear() === now.getFullYear();
+  });
+  const thisYear = all.filter(h => {
+    const d = parseDate(h.date);
+    return d.getFullYear() === now.getFullYear();
+  });
+  const festivals = all.filter(h => h.cat === 'festival');
+
+  // Stats
+  const statsGrid = document.getElementById('statsGrid');
+  statsGrid.innerHTML = `
+    <div class="stat-card">
+      <div class="stat-card-top">
+        <div class="stat-icon red"><i class="fa fa-calendar"></i></div>
+        <span class="stat-badge up">${now.getFullYear()}</span>
+      </div>
+      <div class="stat-num">${all.length}</div>
+      <div class="stat-label">Total Holidays & Events</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-card-top">
+        <div class="stat-icon orange"><i class="fa fa-clock"></i></div>
+      </div>
+      <div class="stat-num">${upcoming.length}</div>
+      <div class="stat-label">Upcoming This Year</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-card-top">
+        <div class="stat-icon green"><i class="fa fa-star"></i></div>
+      </div>
+      <div class="stat-num">${festivals.length}</div>
+      <div class="stat-label">Festivals</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-card-top">
+        <div class="stat-icon blue"><i class="fa fa-calendar-week"></i></div>
+      </div>
+      <div class="stat-num">${thisMonth.length}</div>
+      <div class="stat-label">This Month</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-card-top">
+        <div class="stat-icon purple"><i class="fa fa-map-pin"></i></div>
+      </div>
+      <div class="stat-num">${all.filter(h=>h.cat==='telangana').length}</div>
+      <div class="stat-label">Telangana Events</div>
+    </div>
+  `;
+
+  // This month list
+  const tml = document.getElementById('thisMonthList');
+  if (thisMonth.length === 0) {
+    tml.innerHTML = '<p style="color:var(--text3);font-size:13px">No holidays this month.</p>';
+  } else {
+    tml.innerHTML = thisMonth.sort((a,b) => a.date.localeCompare(b.date)).map(h => {
+      const d = parseDate(h.date);
+      return `<div class="upcoming-item" onclick="openEventModal('${h.id || h.name}')">
+        <div class="ui-date"><div class="day">${d.getDate()}</div><div class="mon">${MONTHS_SHORT[d.getMonth()]}</div></div>
+        <div class="ui-info">
+          <div class="ui-name">${h.name}</div>
+          <div class="ui-cat">${catLabel(h.cat)} · ${h.state}</div>
+        </div>
+        <span class="cat-pill ${h.cat}">${catLabel(h.cat)}</span>
+      </div>`;
+    }).join('');
+  }
+
+  // Upcoming
+  renderUpcoming();
+}
+
+function renderUpcoming() {
+  const all = getAllHolidays();
+  const now = new Date(); now.setHours(0,0,0,0);
+  let upcoming = all
+    .filter(h => parseDate(h.date) >= now)
+    .sort((a,b) => a.date.localeCompare(b.date));
+  if (!state.upcomingShowAll) upcoming = upcoming.slice(0, 8);
+  const ul = document.getElementById('upcomingList');
+  if (upcoming.length === 0) {
+    ul.innerHTML = '<p style="color:var(--text3);font-size:13px;padding:8px 0">No upcoming holidays.</p>';
+    return;
+  }
+  ul.innerHTML = upcoming.map(h => {
+    const d = parseDate(h.date);
+    const diff = daysBetween(now, d);
+    const diffLabel = diff === 0 ? 'Today' : diff === 1 ? 'Tomorrow' : `${diff}d`;
+    return `<div class="upcoming-item" onclick="openEventModal2(${JSON.stringify(h).replace(/"/g,'&quot;')})">
+      <div class="ui-date"><div class="day">${d.getDate()}</div><div class="mon">${MONTHS_SHORT[d.getMonth()]}</div></div>
+      <div class="ui-info">
+        <div class="ui-name">${h.name}</div>
+        <div class="ui-cat">${catLabel(h.cat)}</div>
+      </div>
+      <div class="ui-days ${diff<=3?'soon':''}">${diffLabel}</div>
+    </div>`;
+  }).join('');
+}
+function toggleUpcomingView() {
+  state.upcomingShowAll = !state.upcomingShowAll;
+  document.getElementById('upcomingToggleText').textContent = state.upcomingShowAll ? 'Show Less' : 'Show All';
+  renderUpcoming();
+}
+
+/* ============================================================
+   CALENDAR
+   ============================================================ */
+function renderCalendar() {
+  if (state.calView === 'month') renderMonthView();
+  else if (state.calView === 'week') renderWeekView();
+  else if (state.calView === 'year') renderYearView();
+}
+function changeMonth(dir) {
+  state.calMonth += dir;
+  if (state.calMonth > 11) { state.calMonth = 0; state.calYear++; }
+  if (state.calMonth < 0) { state.calMonth = 11; state.calYear--; }
+  const sel = document.getElementById('calYearSelect');
+  if (sel) sel.value = state.calYear;
+  renderCalendar();
+}
+function goToday() {
+  state.calYear = new Date().getFullYear();
+  state.calMonth = new Date().getMonth();
+  renderCalendar();
+}
+function setView(v, btn) {
+  state.calView = v;
+  document.querySelectorAll('.view-tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  renderCalendar();
+}
+function setCalFilter(f, btn) {
+  state.calFilter = f;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderCalendar();
+}
+/* category icon map */
+const CAT_ICONS = {national:'fa-flag',telangana:'fa-map-pin',festival:'fa-star',event:'fa-calendar-check',bank:'fa-landmark',telugu:'fa-om',admin:'fa-pen',manual:'fa-user-tag'};
+const CAT_BG    = {national:'#fde8e4',telangana:'#fff3e0',festival:'#e8f5e9',event:'#e3f2fd',bank:'#fffde7',telugu:'#e0f7fa',admin:'#f3e5f5',manual:'#f3e5f5'};
+const CAT_FG    = {national:'#b71c1c',telangana:'#bf360c',festival:'#1b5e20',event:'#0d47a1',bank:'#f57f17',telugu:'#006064',admin:'#4a148c',manual:'#4a148c'};
+const CAT_BORDER= {national:'#e53935',telangana:'#f57c00',festival:'#43a047',event:'#1e88e5',bank:'#fdd835',telugu:'#00acc1',admin:'#8e24aa',manual:'#8e24aa'};
+
+function buildTodayPanel(selDate, selEvs) {
+  const selD = parseDate(selDate);
+  const dayLabel = `${DAYS[selD.getDay()]}, ${MONTHS[selD.getMonth()]} ${selD.getDate()}`;
+  const evHtml = selEvs.length ? selEvs.map(e => {
+    const bg = CAT_BG[e.cat]||'#f5f5f5';
+    const fg = CAT_FG[e.cat]||'#333';
+    const bd = CAT_BORDER[e.cat]||'#999';
+    const ico = CAT_ICONS[e.cat]||'fa-circle';
+    return `<div class="ac-today-event-item" onclick="openEventModal2(${JSON.stringify(e).replace(/"/g,'&quot;')})">
+      <div class="ac-tei-left" style="background:${bd}"></div>
+      <div class="ac-tei-icon" style="background:${bg}"><i class="fa ${ico}" style="color:${fg}"></i></div>
+      <div style="flex:1;min-width:0">
+        <div class="ac-tei-name">${e.name}</div>
+        <div class="ac-tei-meta">
+          <span class="ac-tei-badge" style="background:${bg};color:${fg}">${catLabel(e.cat)}</span>
+          <span>·</span>
+          <span>${e.state||'All India'}</span>
+        </div>
+      </div>
+    </div>`;
+  }).join('')
+  : `<div class="ac-no-events">
+      <i class="fa fa-calendar-xmark"></i>
+      <p>No events</p>
+      <span>Nothing scheduled</span>
+    </div>`;
+  return {dayLabel, evHtml};
+}
+
+function renderMonthView() {
+  const y = state.calYear, m = state.calMonth;
+  const firstDay = new Date(y, m, 1).getDay();
+  const daysInMonth = new Date(y, m+1, 0).getDate();
+  const prevDays = new Date(y, m, 0).getDate();
+  const tStr = `${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+  document.getElementById('calMonthLabel').textContent = `${MONTHS[m]} ${y}`;
+
+  let cells = '';
+  for (let i = 0; i < 42; i++) {
+    let day, mo = m, yr = y, other = false;
+    if (i < firstDay) { day = prevDays - firstDay + i + 1; mo = m-1; if(mo<0){mo=11;yr--;} other=true; }
+    else if (i >= firstDay + daysInMonth) { day = i - firstDay - daysInMonth + 1; mo = m+1; if(mo>11){mo=0;yr++;} other=true; }
+    else { day = i - firstDay + 1; }
+    const dateStr = `${yr}-${String(mo+1).padStart(2,'0')}-${String(day).padStart(2,'0')}`;
+    const isToday = dateStr === tStr;
+    const isWeekend = (i % 7 === 0 || i % 7 === 6);
+    let evs = getAllHolidays().filter(h => h.date === dateStr);
+    if (state.calFilter !== 'all') evs = evs.filter(e => e.cat === state.calFilter);
+
+    // Determine dominant category for cell highlight
+    const priCat = evs[0]?.cat || '';
+    const hasCls = priCat && !other ? `has-${priCat}` : '';
+
+    const evHtml = evs.slice(0,2).map(e => {
+      const ico = CAT_ICONS[e.cat]||'fa-circle';
+      return `<div class="ac-evt ${e.cat}" onclick="event.stopPropagation();openEventModal2(${JSON.stringify(e).replace(/"/g,'&quot;')})" title="${e.name}">
+        <i class="fa ${ico}" style="font-size:7px;margin-right:2px;vertical-align:middle"></i>${e.name}
+      </div>`;
+    }).join('') + (evs.length > 2 ? `<div class="ac-evt-more">+${evs.length-2} more</div>` : '');
+
+    cells += `<div class="ac-cell ${other?'other-month':''} ${isToday?'today':''} ${isWeekend&&!other?'weekend':''} ${hasCls}" onclick="acSelectDate('${dateStr}')">
+      <div class="ac-cell-day">${day}</div>
+      <div class="ac-cell-events">${evHtml}</div>
+    </div>`;
+  }
+
+  const monthEvs = getAllHolidays().filter(h => {
+    const d = parseDate(h.date); return d.getMonth()===m && d.getFullYear()===y;
+  });
+
+  const selDate = state.selectedDate || tStr;
+  const selEvs  = getAllHolidays().filter(h => h.date === selDate);
+  const {dayLabel, evHtml: todayEvHtml} = buildTodayPanel(selDate, selEvs);
+
+  const nowD = new Date(); nowD.setHours(0,0,0,0);
+  const upcoming = getAllHolidays()
+    .filter(h => parseDate(h.date) >= nowD)
+    .sort((a,b) => a.date.localeCompare(b.date))
+    .slice(0,7);
+  const upHtml = upcoming.map(h => {
+    const d = parseDate(h.date);
+    return `<div class="ac-up-item" onclick="openEventModal2(${JSON.stringify(h).replace(/"/g,'&quot;')})">
+      <div class="ac-up-dot" style="background:${CAT_BORDER[h.cat]||'#999'}"></div>
+      <div class="ac-up-name">${h.name}</div>
+      <span class="ac-up-tag ${h.cat}">${catLabel(h.cat)}</span>
+      <div class="ac-up-date">${MONTHS_SHORT[d.getMonth()]} ${d.getDate()}</div>
+    </div>`;
+  }).join('');
+
+  const legendItems = [
+    {cat:'national',label:'National'},
+    {cat:'telangana',label:'Telangana'},
+    {cat:'festival',label:'Festival'},
+    {cat:'telugu',label:'Telugu'},
+    {cat:'event',label:'Events'},
+    {cat:'bank',label:'Bank'},
+  ];
+  const legendHtml = legendItems.map(l=>
+    `<div class="ac-legend-item">
+      <div class="ac-legend-dot" style="background:${CAT_BORDER[l.cat]}"></div>
+      <span>${l.label}</span>
+    </div>`).join('');
+
+  // Build month holidays sidebar panel
+  const monthHolsSorted = monthEvs.sort((a,b) => a.date.localeCompare(b.date));
+  const monthHolsHtml = monthHolsSorted.length ? monthHolsSorted.map(h => {
+    const d = parseDate(h.date);
+    const bd = CAT_BORDER[h.cat]||'#999';
+    const bg = CAT_BG[h.cat]||'#f5f5f5';
+    const fg = CAT_FG[h.cat]||'#333';
+    const ico = CAT_ICONS[h.cat]||'fa-circle';
+    return '<div class="month-hol-item" onclick="openEventModal2('+JSON.stringify(h).replace(/"/g,'&quot;')+')" style="border-left:3px solid '+bd+'">'
+      +'<div class="month-hol-date">'+DAYS[d.getDay()].slice(0,2)+'<br><strong>'+d.getDate()+'</strong></div>'
+      +'<div class="month-hol-ico" style="background:'+bg+'"><i class="fa '+ico+'" style="color:'+fg+';font-size:11px"></i></div>'
+      +'<div class="month-hol-info"><div class="month-hol-name">'+h.name+'</div>'
+      +'<div class="month-hol-cat" style="color:'+fg+'">'+catLabel(h.cat)+'</div></div></div>';
+  }).join('')
+  : '<div style="text-align:center;padding:20px 10px;color:var(--text3);font-size:12px"><i class="fa fa-calendar-xmark" style="font-size:24px;opacity:.2;display:block;margin-bottom:8px"></i>No holidays this month</div>';
+
+  document.getElementById('calendarView').innerHTML = `
+    <div class="ac-wrapper" style="grid-template-columns:1fr 300px">
+      <div class="ac-left">
+        <div class="ac-header">
+          <div class="ac-header-left">
+            <i class="fa fa-calendar-days"></i>
+            <span class="ac-title">Holiday Calendar</span>
+          </div>
+          <span class="ac-event-count">${monthEvs.length} events</span>
+        </div>
+        <div class="ac-nav">
+          <button class="ac-nav-btn" onclick="changeMonth(-1)"><i class="fa fa-chevron-left"></i></button>
+          <div class="ac-month-label">${MONTHS[m]} ${y}</div>
+          <button class="ac-nav-btn" onclick="changeMonth(1)"><i class="fa fa-chevron-right"></i></button>
+          <button class="ac-today-pill" onclick="goToday()"><i class="fa fa-location-dot" style="margin-right:4px"></i>Today &middot; ${MONTHS_SHORT[today.getMonth()]} ${today.getDate()}</button>
+        </div>
+        <div class="ac-legend">${legendHtml}</div>
+        <div class="ac-grid-wrap">
+          <div class="ac-weekdays">${DAYS.map(d=>`<div class="ac-wd">${d}</div>`).join('')}</div>
+          <div class="ac-days">${cells}</div>
+        </div>
+      </div>
+      <div class="ac-right" style="display:flex;flex-direction:column;min-height:0">
+        <div class="ac-right-top">
+          <div class="ac-day-label">Selected Date</div>
+          <div class="ac-day-value">${dayLabel}</div>
+        </div>
+        <div class="ac-today-events" style="max-height:180px;overflow-y:auto">${todayEvHtml}</div>
+        <div style="border-top:2px solid var(--border);background:linear-gradient(135deg,#1e3a5f,#2c5f8a);padding:10px 14px 8px;display:flex;align-items:center;justify-content:space-between">
+          <div style="font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.85)">
+            <i class="fa fa-list-ul" style="margin-right:5px"></i>${MONTHS[m]} Holidays
+          </div>
+          <span style="background:rgba(255,255,255,.2);color:#fff;font-size:11px;font-weight:700;padding:2px 10px;border-radius:100px">${monthEvs.length}</span>
+        </div>
+        <div style="flex:1;overflow-y:auto;padding:8px 10px;background:var(--surface2)" id="monthHolsList">
+          ${monthHolsHtml}
+        </div>
+        <div class="ac-upcoming" style="border-top:1px solid var(--border);max-height:150px;overflow-y:auto">
+          <div class="ac-upcoming-label">Next Upcoming</div>
+          ${upHtml}
+        </div>
+      </div>
+    </div>`;
+}
+
+function acSelectDate(dateStr) {
+  state.selectedDate = dateStr;
+  const selEvs = getAllHolidays().filter(h => h.date === dateStr);
+  const {dayLabel, evHtml} = buildTodayPanel(dateStr, selEvs);
+  const rt = document.querySelector('.ac-right-top');
+  const rb = document.querySelector('.ac-today-events');
+  if (rt) rt.innerHTML = `<div class="ac-day-label">Selected Date</div><div class="ac-day-value">${dayLabel}</div>`;
+  if (rb) rb.innerHTML = evHtml;
+  // Visual selected state
+  document.querySelectorAll('.ac-cell').forEach(c => c.classList.remove('ac-selected'));
+  const cells = document.querySelectorAll('.ac-cell');
+  cells.forEach(c => {
+    if (c.getAttribute('onclick') && c.getAttribute('onclick').includes(`'${dateStr}'`)) {
+      c.classList.add('ac-selected');
+    }
+  });
+}
+
+function renderWeekView() {
+  const y = state.calYear, m = state.calMonth;
+  document.getElementById('calMonthLabel').textContent = `${MONTHS[m]} ${y}`;
+  // Get Monday of current week (or start of month if first view)
+  const firstOfMonth = new Date(y, m, 1);
+  const dayOfWeek = firstOfMonth.getDay();
+  const weekStart = new Date(firstOfMonth);
+  weekStart.setDate(firstOfMonth.getDate() - dayOfWeek);
+
+  let headerHtml = '', eventsHtml = '';
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(weekStart);
+    d.setDate(weekStart.getDate() + i);
+    const isToday = d.toDateString() === new Date().toDateString();
+    const dateStr = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+    let evs = getAllHolidays().filter(h => h.date === dateStr);
+    if (state.calFilter !== 'all') evs = evs.filter(e => e.cat === state.calFilter);
+
+    headerHtml += `<div class="week-day-header">
+      <div class="wdh-name">${DAYS[d.getDay()]}</div>
+      <div class="wdh-date ${isToday?'today-date':''}">${d.getDate()}</div>
+    </div>`;
+    eventsHtml += `<div class="week-day-cell">
+      ${evs.map(e=>`<div class="cell-event ${e.cat}" onclick="openEventModal2(${JSON.stringify(e).replace(/"/g,'&quot;')})">${e.name}</div>`).join('')}
+    </div>`;
+  }
+
+  document.getElementById('calendarView').innerHTML = `
+    <div class="week-grid">
+      <div class="week-header">${headerHtml}</div>
+      <div class="week-events-row">${eventsHtml}</div>
+    </div>`;
+}
+
+function renderYearView() {
+  const y = state.calYear;
+  document.getElementById('calMonthLabel').textContent = `${y}`;
+  const tStr = `${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+
+  // Category priority order (higher = wins background color)
+  const CAT_PRIORITY = {national:7,telangana:6,festival:5,bank:4,telugu:3,event:2,admin:1,manual:1};
+  // Dot colors for multi-event cells
+  const DOT_COLORS = {national:'#ef5350',telangana:'#ffa726',festival:'#66bb6a',telugu:'#26a69a',event:'#42a5f5',bank:'#ffca28',admin:'#ab47bc',manual:'#ab47bc'};
+  // Background gradient swatches for legend
+  const LEGEND_SWATCHES = {
+    national:'linear-gradient(135deg,#e53935,#ef5350)',
+    festival:'linear-gradient(135deg,#43a047,#66bb6a)',
+    telangana:'linear-gradient(135deg,#f57c00,#ffa726)',
+    telugu:'linear-gradient(135deg,#00897b,#26a69a)',
+    event:'linear-gradient(135deg,#1e88e5,#42a5f5)',
+    bank:'linear-gradient(135deg,#f9a825,#ffca28)',
+    manual:'linear-gradient(135deg,#8e24aa,#ab47bc)',
+  };
+
+  // Legend html
+  const legendHtml = `<div class="year-legend">
+    ${Object.entries({
+      national:'National Holiday', festival:'Festival', telangana:'Telangana',
+      telugu:'Telugu Occasion', event:'Special Day', bank:'Bank Holiday', manual:'Custom'
+    }).map(([cat,lbl]) => `<div class="year-legend-item">
+      <div class="year-legend-swatch" style="background:${LEGEND_SWATCHES[cat]}"></div>${lbl}
+    </div>`).join('')}
+    <div class="year-legend-item">
+      <div class="year-legend-swatch" style="background:linear-gradient(135deg,#2c5f8a,#3a7bd5);border-radius:50%"></div>Today
+    </div>
+    <div class="year-legend-item">
+      <div class="year-legend-swatch" style="background:transparent;border:1px solid #e05c5c;display:flex;align-items:center;justify-content:center">
+        <span style="font-size:8px;color:#e05c5c;font-weight:700">7</span>
+      </div>Weekend
+    </div>
+  </div>`;
+
+  let html = legendHtml + '<div class="year-grid">';
+  for (let mo = 0; mo < 12; mo++) {
+    const firstDay = new Date(y, mo, 1).getDay();
+    const daysInMonth = new Date(y, mo+1, 0).getDate();
+    let miniCells = '';
+    let monthEventCount = 0;
+
+    // Empty leading cells
+    for (let i = 0; i < firstDay; i++) miniCells += '<div class="mini-cell other"></div>';
+
+    for (let d = 1; d <= daysInMonth; d++) {
+      const dateStr = `${y}-${String(mo+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
+      const isToday = dateStr === tStr;
+      let evs = getAllHolidays().filter(h => h.date === dateStr);
+      if (state.calFilter !== 'all') evs = evs.filter(e => e.cat === state.calFilter);
+      const dow = new Date(y, mo, d).getDay();
+      const isWeekend = dow === 0 || dow === 6;
+      if (evs.length) monthEventCount++;
+
+      // Pick dominant category by priority
+      const sorted = evs.slice().sort((a,b) => (CAT_PRIORITY[b.cat]||0) - (CAT_PRIORITY[a.cat]||0));
+      const mainEv = sorted[0];
+      const mainCat = mainEv?.cat || '';
+
+      // Build tooltip text
+      const tipNames = evs.map(e => e.name).join(' · ');
+
+      // Build multi-event dot strip (up to 3 unique cats)
+      let dotsHtml = '';
+      if (evs.length > 1 && !isToday) {
+        const uniqueCats = [...new Set(evs.map(e=>e.cat))].slice(0,3);
+        dotsHtml = `<div class="mini-dots">${uniqueCats.map(c=>`<div class="mini-dot" style="background:${DOT_COLORS[c]||'#999'};${mainCat?'box-shadow:0 0 0 1px rgba(255,255,255,.6)':''}"></div>`).join('')}</div>`;
+      }
+
+      const catCls = (!isToday && mainCat) ? `hcat-${mainCat}` : '';
+      const wkCls = (isWeekend && !isToday && !mainCat) ? 'weekend-cell' : '';
+      const clickCls = evs.length ? 'clickable' : '';
+      const onclick = evs.length ? `openEventModal2(${JSON.stringify(mainEv).replace(/"/g,'&quot;')})` : '';
+      const title = tipNames ? `title="${tipNames.replace(/"/g,'&quot;')}"` : '';
+
+      miniCells += `<div class="mini-cell ${isToday?'today-mini':''} ${catCls} ${wkCls} ${clickCls}"
+        ${onclick?`onclick="${onclick}"`:''}
+        ${title}>${d}${dotsHtml}</div>`;
+    }
+
+    // Month header gradient accent for months with many events
+    const mchCls = monthEventCount > 0 ? 'has-events' : '';
+    html += `<div class="mini-cal">
+      <div class="mini-cal-header" style="background:${monthEventCount>0?'linear-gradient(135deg,var(--surface2),var(--surface))':'var(--surface2)'}">
+        <span style="color:var(--text)">${MONTHS[mo]}</span>
+        <span class="mch-count ${mchCls}">${monthEventCount > 0 ? monthEventCount + ' 🎉' : '0'}</span>
+      </div>
+      <div class="mini-cal-grid">
+        <div class="mini-wd-row">${DAYS.map(d=>`<div class="mini-wd">${d[0]}</div>`).join('')}</div>
+        <div class="mini-days-row">${miniCells}</div>
+      </div>
+    </div>`;
+  }
+  html += '</div>';
+  document.getElementById('calendarView').innerHTML = html;
+}
+
+/* ============================================================
+   HOLIDAY LIST
+   ============================================================ */
+function renderHolidayList() {
+  const catFilter = document.getElementById('listCatFilter').value;
+  const monFilter = document.getElementById('listMonthFilter').value;
+  const sortFilter = document.getElementById('listSortFilter').value;
+  const yrEl = document.getElementById('listYearFilter');
+  const yrFilter = yrEl ? yrEl.value : 'all';
+
+  let list = getAllHolidays();
+  if (catFilter !== 'all') list = list.filter(h => h.cat === catFilter);
+  if (monFilter !== 'all') list = list.filter(h => parseDate(h.date).getMonth() === parseInt(monFilter));
+  if (yrFilter !== 'all') list = list.filter(h => parseDate(h.date).getFullYear() === parseInt(yrFilter));
+  if (sortFilter === 'date') list.sort((a,b) => a.date.localeCompare(b.date));
+  if (sortFilter === 'name') list.sort((a,b) => a.name.localeCompare(b.name));
+
+  const body = document.getElementById('holidayListBody');
+  if (list.length === 0) {
+    body.innerHTML = '<div style="padding:28px;text-align:center;color:var(--text3);font-size:13px">No holidays found.</div>';
+    return;
+  }
+  body.innerHTML = list.map((h, i) => {
+    const d = parseDate(h.date);
+    const isAdmin = h.cat === 'admin';
+    return `<div class="ht-row" onclick="openEventModal2(${JSON.stringify(h).replace(/"/g,'&quot;')})">
+      <div class="ht-num">${i+1}</div>
+      <div><div class="ht-name">${h.name}</div><div class="ht-sub">${h.state}</div></div>
+      <div><span class="cat-pill ${h.cat}">${catLabel(h.cat)}</span></div>
+      <div class="ht-date">${formatDate(d)}</div>
+      <div class="ht-actions" onclick="event.stopPropagation()">
+        ${isAdmin&&state.adminLoggedIn ? `
+          <button class="ht-action-btn" title="Edit" onclick="editEvent('${h.id}')"><i class="fa fa-pencil"></i></button>
+          <button class="ht-action-btn del" title="Delete" onclick="deleteEvent('${h.id}')"><i class="fa fa-trash"></i></button>
+        ` : '<button class="ht-action-btn" onclick="openEventModal2('+JSON.stringify(h).replace(/"/g,'&quot;')+')"><i class="fa fa-eye"></i></button>'}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+/* ============================================================
+   STATS
+   ============================================================ */
+function renderStats() {
+  const all = getAllHolidays();
+  const cats = {national:0,telangana:0,festival:0,event:0,admin:0,bank:0};
+  all.forEach(h => { if(cats[h.cat]!==undefined) cats[h.cat]++; });
+
+  const colors = {national:'var(--red)',telangana:'var(--orange)',festival:'var(--green)',event:'var(--blue)',admin:'var(--purple)',bank:'var(--accent2)'};
+  const maxVal = Math.max(...Object.values(cats));
+
+  const barChart = document.getElementById('catBarChart');
+  barChart.innerHTML = Object.entries(cats).map(([cat, count]) => `
+    <div class="bar-row">
+      <div class="bar-label">${catLabel(cat)}</div>
+      <div class="bar-track">
+        <div class="bar-fill" style="width:${maxVal?Math.round(count/maxVal*100):0}%;background:${colors[cat]}">
+          <span class="bar-val">${count}</span>
+        </div>
+      </div>
+    </div>
+  `).join('');
+
+  // Monthly heatmap
+  const monthlyCounts = Array(12).fill(0);
+  all.forEach(h => { const d = parseDate(h.date); if(d.getFullYear()===2025) monthlyCounts[d.getMonth()]++; });
+  const maxMonth = Math.max(...monthlyCounts);
+  const heat = document.getElementById('monthHeat');
+  heat.innerHTML = monthlyCounts.map((count, i) => {
+    const opacity = maxMonth ? 0.2 + (count/maxMonth)*0.8 : 0.1;
+    return `<div class="heat-cell" style="background:rgba(200,75,49,${opacity})" title="${MONTHS[i]}: ${count} events">
+      <div class="heat-mon">${MONTHS_SHORT[i]}</div>
+      <div class="heat-count">${count}</div>
+    </div>`;
+  }).join('');
+
+  // Quick stats
+  const qs = document.getElementById('quickStatsBody');
+  const now = new Date(); now.setHours(0,0,0,0);
+  const upcoming = all.filter(h => parseDate(h.date) >= now).sort((a,b)=>a.date.localeCompare(b.date));
+  const next = upcoming[0];
+  qs.innerHTML = `
+    <div style="display:flex;flex-direction:column;gap:14px;padding:4px 0">
+      ${[
+        ['Total Events', all.length],
+        ['National Holidays', cats.national],
+        ['Telangana Events', cats.telangana],
+        ['Festivals', cats.festival],
+        ['Important Days', cats.event],
+        ['Custom Events', cats.admin],
+      ].map(([k,v]) => `
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:13px">
+          <span style="color:var(--text2)">${k}</span>
+          <span style="font-weight:600;font-family:var(--font-mono)">${v}</span>
+        </div>
+      `).join('')}
+      ${next ? `
+        <div style="border-top:1px solid var(--border);padding-top:14px;margin-top:4px">
+          <div style="font-size:11px;color:var(--text3);margin-bottom:8px;text-transform:uppercase;letter-spacing:.05em;font-weight:600">Next Holiday</div>
+          <div style="font-size:14px;font-weight:600">${next.name}</div>
+          <div style="font-size:12px;color:var(--text3);margin-top:3px">${formatDate(parseDate(next.date))}</div>
+          <div style="margin-top:8px"><span class="cat-pill ${next.cat}">${catLabel(next.cat)}</span></div>
+        </div>
+      ` : ''}
+    </div>
+  `;
+}
+
+/* ============================================================
+   SEARCH
+   ============================================================ */
+function handleSearch(q) {
+  const res = document.getElementById('searchResults');
+  if (!q.trim()) { res.style.display='none'; return; }
+  const matches = getAllHolidays().filter(h =>
+    h.name.toLowerCase().includes(q.toLowerCase()) ||
+    (h.desc&&h.desc.toLowerCase().includes(q.toLowerCase())) ||
+    catLabel(h.cat).toLowerCase().includes(q.toLowerCase())
+  ).slice(0, 8);
+
+  if (matches.length === 0) {
+    res.innerHTML = '<div style="padding:14px;text-align:center;color:var(--text3);font-size:13px">No results found.</div>';
+  } else {
+    res.innerHTML = matches.map(h => `
+      <div class="search-result-item" onclick="openEventModal2(${JSON.stringify(h).replace(/"/g,'&quot;')});document.getElementById('searchResults').style.display='none';document.getElementById('searchInput').value=''">
+        <div class="sri-dot" style="background:${getCatColor(h.cat)}"></div>
+        <div class="sri-info">
+          <div class="sri-name">${h.name}</div>
+          <div class="sri-meta">${formatDate(parseDate(h.date))} · ${catLabel(h.cat)}</div>
+        </div>
+      </div>`).join('');
+  }
+  res.style.display = 'block';
+}
+document.addEventListener('click', e => {
+  if (!e.target.closest('.search-wrap')) {
+    document.getElementById('searchResults').style.display = 'none';
+  }
+});
+
+/* ============================================================
+   MODALS
+   ============================================================ */
+function openModal(id) { document.getElementById(id).classList.add('open'); }
+function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+
+function openEventModal2(h) {
+  const d = parseDate(h.date);
+  const importanceColors = ['','var(--text3)','var(--blue)','var(--accent2)','var(--orange)','var(--red)'];
+  const importanceLabels = ['','Low','Medium','High','Very High','Critical'];
+  const imp = h.importance || 3;
+  document.getElementById('eventModalTitle').textContent = h.name;
+  document.getElementById('eventModalBody').innerHTML = `
+    <div class="event-detail-row"><div class="edr-label">Date</div><div class="edr-value">${formatDate(d)}</div></div>
+    <div class="event-detail-row"><div class="edr-label">Category</div><div class="edr-value"><span class="cat-pill ${h.cat}">${catLabel(h.cat)}</span></div></div>
+    <div class="event-detail-row"><div class="edr-label">State</div><div class="edr-value">${h.state||'All India'}</div></div>
+    <div class="event-detail-row"><div class="edr-label">Importance</div>
+      <div class="edr-value" style="width:100%">
+        <span style="color:${importanceColors[imp]};font-weight:600">${importanceLabels[imp]}</span>
+        <div class="importance-bar"><div class="importance-fill" style="width:${imp/5*100}%;background:${importanceColors[imp]}"></div></div>
+      </div>
+    </div>
+    ${h.desc ? `<div class="event-desc">${h.desc}</div>` : ''}
+  `;
+  openModal('eventModal');
+}
+
+function openEventModal(idOrName) {
+  const h = getAllHolidays().find(e => e.id === idOrName || e.name === idOrName);
+  if (h) openEventModal2(h);
+}
+
+/* ============================================================
+   ADMIN
+   ============================================================ */
+function openAdminLogin() {
+  if (state.adminLoggedIn) {
+    // Show admin panel
+    showPage('holidays', null);
+    renderAdminPanel();
+    return;
+  }
+  openModal('loginModal');
+}
+function doLogin() {
+  const user = document.getElementById('loginUser').value;
+  const pass = document.getElementById('loginPass').value;
+  if (user === 'admin' && pass === 'admin123') {
+    state.adminLoggedIn = true;
+    closeModal('loginModal');
+    document.getElementById('adminBtn').classList.add('logged-in');
+    document.getElementById('adminBtnText').textContent = 'Admin ✓';
+    // Add admin nav items
+    renderAdminPanel();
+    showPage('holidays',null);
+    toast('Logged in as admin','success');
+  } else {
+    toast('Invalid credentials','error');
+  }
+}
+function renderAdminPanel() {
+  const adminEvs = loadAdminEvents();
+  // Add admin nav if not exists
+  if (!document.getElementById('adminNavSection')) {
+    const sec = document.createElement('div');
+    sec.className = 'sidebar-section'; sec.id = 'adminNavSection';
+    sec.innerHTML = `
+      <div class="sidebar-label">Admin</div>
+      <div class="nav-item" onclick="openAddEvent(null)"><i class="fa fa-plus" style="color:var(--green)"></i>Add Event</div>
+      <div class="nav-item" onclick="doLogout()"><i class="fa fa-right-from-bracket" style="color:var(--red)"></i>Logout</div>`;
+    document.getElementById('sidebar').insertBefore(sec, document.querySelector('.sidebar-bottom'));
+  }
+}
+function openAddEvent(id) {
+  state.editEventId = id;
+  document.getElementById('addEventTitle').textContent = id ? 'Edit Event' : 'Add Event';
+  document.getElementById('editEventId').value = id || '';
+  if (id) {
+    const ev = loadAdminEvents().find(e => e.id === id);
+    if (ev) {
+      document.getElementById('evName').value = ev.name;
+      document.getElementById('evDate').value = ev.date;
+      document.getElementById('evCat').value = ev.cat;
+      document.getElementById('evState').value = ev.state;
+      document.getElementById('evDesc').value = ev.desc || '';
+    }
+  } else {
+    document.getElementById('evName').value='';
+    document.getElementById('evDate').value='';
+    document.getElementById('evCat').value='admin';
+    document.getElementById('evState').value='All India';
+    document.getElementById('evDesc').value='';
+  }
+  openModal('addEventModal');
+}
+function editEvent(id) { if (state.adminLoggedIn) openAddEvent(id); }
+function deleteEvent(id) {
+  if (!state.adminLoggedIn) return;
+  let evs = loadAdminEvents().filter(e => e.id !== id);
+  saveAdminEvents(evs);
+  renderHolidayList();
+  toast('Event deleted','info');
+}
+function saveEvent() {
+  const name = document.getElementById('evName').value.trim();
+  const date = document.getElementById('evDate').value;
+  if (!name || !date) { toast('Name and date are required','error'); return; }
+  const id = document.getElementById('editEventId').value;
+  const ev = {
+    id: id || 'admin_' + Date.now(),
+    name,
+    date,
+    cat: document.getElementById('evCat').value,
+    state: document.getElementById('evState').value,
+    desc: document.getElementById('evDesc').value,
+    importance: 3
+  };
+  let evs = loadAdminEvents();
+  if (id) evs = evs.map(e => e.id === id ? ev : e);
+  else evs.push(ev);
+  saveAdminEvents(evs);
+  closeModal('addEventModal');
+  renderHolidayList();
+  toast(id ? 'Event updated' : 'Event added','success');
+}
+function doLogout() {
+  state.adminLoggedIn = false;
+  document.getElementById('adminBtn').classList.remove('logged-in');
+  document.getElementById('adminBtnText').textContent = 'Admin';
+  const sec = document.getElementById('adminNavSection');
+  if (sec) sec.remove();
+  toast('Logged out','info');
+}
+
+
+/* ============================================================
+   MANUAL HOLIDAYS
+   ============================================================ */
+function loadManualHolidays() {
+  try { return JSON.parse(localStorage.getItem('manualHolidays') || '[]'); } catch(e) { return []; }
+}
+function saveManualHolidays(arr) {
+  localStorage.setItem('manualHolidays', JSON.stringify(arr));
+}
+function openManualHoliday() {
+  document.getElementById('mhName').value = '';
+  document.getElementById('mhDate').value = '';
+  document.getElementById('mhType').value = 'manual';
+  document.getElementById('mhRepeat').value = 'none';
+  document.getElementById('mhDesc').value = '';
+  renderManualList();
+  openModal('manualHolidayModal');
+}
+function saveManualHoliday() {
+  const name = document.getElementById('mhName').value.trim();
+  const date = document.getElementById('mhDate').value;
+  if (!name || !date) { toast('Name and date are required','error'); return; }
+  const arr = loadManualHolidays();
+  const entry = {
+    id: 'mh_' + Date.now(),
+    name,
+    date,
+    cat: document.getElementById('mhType').value,
+    state: 'Personal',
+    desc: document.getElementById('mhDesc').value,
+    importance: 3,
+    repeat: document.getElementById('mhRepeat').value,
+    isManual: true
+  };
+  arr.push(entry);
+  saveManualHolidays(arr);
+  renderManualList();
+  renderHolidayList();
+  renderDashboard();
+  toast('Holiday added successfully!','success');
+  document.getElementById('mhName').value = '';
+  document.getElementById('mhDate').value = '';
+  document.getElementById('mhDesc').value = '';
+}
+function deleteManualHoliday(id) {
+  const arr = loadManualHolidays().filter(h => h.id !== id);
+  saveManualHolidays(arr);
+  renderManualList();
+  renderHolidayList();
+  renderDashboard();
+  toast('Holiday removed','info');
+}
+function renderManualList() {
+  const arr = loadManualHolidays();
+  const el = document.getElementById('mhSavedList');
+  if (!arr.length) { el.innerHTML = ''; return; }
+  el.innerHTML = `<div style="font-size:12px;font-weight:600;color:var(--text2);margin-bottom:8px">Your Manual Holidays (${arr.length})</div>` +
+    arr.map(h => `<div style="display:flex;align-items:center;gap:8px;padding:8px 10px;background:var(--surface2);border-radius:var(--radius-sm);border:1px solid var(--border);margin-bottom:6px">
+      <div style="flex:1">
+        <div style="font-size:13px;font-weight:500">${h.name}</div>
+        <div style="font-size:11px;color:var(--text3)">${h.date} · ${catLabel(h.cat)}${h.repeat==='yearly'?' · Yearly':''}</div>
+      </div>
+      <button onclick="deleteManualHoliday('${h.id}')" style="width:26px;height:26px;border-radius:var(--radius-sm);background:rgba(200,75,49,.1);border:1px solid var(--border);color:var(--red);cursor:pointer;font-size:11px" title="Delete"><i class="fa fa-trash"></i></button>
+    </div>`).join('');
+}
+
+/* ============================================================
+   IMPORT HOLIDAYS
+   ============================================================ */
+let _importParsed = [];
+function openImportHoliday() {
+  _importParsed = [];
+  document.getElementById('importPreview').innerHTML = '';
+  document.getElementById('importStatus').style.display = 'none';
+  document.getElementById('importConfirmBtn').disabled = true;
+  document.getElementById('importConfirmBtn').style.opacity = '.5';
+  document.getElementById('importFileInput').value = '';
+  openModal('importHolidayModal');
+}
+function handleImportDrop(e) {
+  e.preventDefault();
+  document.getElementById('importDrop').classList.remove('dragover');
+  const file = e.dataTransfer.files[0];
+  if (file) processImportFile(file);
+}
+function handleImportFile(input) {
+  const file = input.files[0];
+  if (file) processImportFile(file);
+}
+function processImportFile(file) {
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    const content = e.target.result;
+    try {
+      if (file.name.endsWith('.json')) {
+        _importParsed = JSON.parse(content);
+        if (!Array.isArray(_importParsed)) throw new Error('JSON must be an array');
+        _importParsed = _importParsed.map((h, i) => ({
+          id: 'imp_' + Date.now() + '_' + i,
+          name: h.name || h.Name || 'Unnamed',
+          date: h.date || h.Date || '',
+          cat: h.cat || h.Category || h.category || 'manual',
+          state: h.state || h.State || 'All India',
+          desc: h.desc || h.Description || h.description || '',
+          importance: h.importance || 3,
+          isManual: true
+        })).filter(h => h.date);
+      } else {
+        // CSV parsing
+        const lines = content.trim().split('\n');
+        const headers = lines[0].toLowerCase().split(',');
+        _importParsed = lines.slice(1).map((line, i) => {
+          const cols = line.split(',').map(c => c.replace(/^"|"$/g,'').trim());
+          return {
+            id: 'imp_' + Date.now() + '_' + i,
+            name: cols[0] || 'Unnamed',
+            date: cols[1] || '',
+            cat: cols[2]?.toLowerCase() || 'manual',
+            state: cols[3] || 'All India',
+            desc: cols[4] || '',
+            importance: 3,
+            isManual: true
+          };
+        }).filter(h => h.date && h.name);
+      }
+      showImportPreview();
+    } catch(err) {
+      toast('Error parsing file: ' + err.message, 'error');
+    }
+  };
+  reader.readAsText(file);
+}
+function showImportPreview() {
+  if (!_importParsed.length) { toast('No valid holidays found in file','error'); return; }
+  const preview = document.getElementById('importPreview');
+  preview.innerHTML = '<div style="font-size:11px;font-weight:600;color:var(--text2);margin-bottom:8px">Preview (' + _importParsed.length + ' holidays found):</div>' +
+    _importParsed.slice(0,10).map(h => `<div class="import-row">
+      <div class="import-row-name">${h.name}</div>
+      <div class="import-row-date">${h.date}</div>
+      <span class="cat-pill ${h.cat}" style="font-size:9px">${catLabel(h.cat)}</span>
+    </div>`).join('') +
+    (_importParsed.length > 10 ? `<div style="font-size:11px;color:var(--text3);padding:4px 0">...and ${_importParsed.length - 10} more</div>` : '');
+  document.getElementById('importConfirmBtn').disabled = false;
+  document.getElementById('importConfirmBtn').style.opacity = '1';
+}
+function confirmImport() {
+  if (!_importParsed.length) return;
+  const arr = loadManualHolidays();
+  _importParsed.forEach(h => arr.push(h));
+  saveManualHolidays(arr);
+  renderHolidayList();
+  renderDashboard();
+  if (state.currentPage === 'calendar') renderCalendar();
+  closeModal('importHolidayModal');
+  toast(_importParsed.length + ' holidays imported successfully!', 'success');
+  _importParsed = [];
+}
+
+/* ============================================================
+   EXPORT
+   ============================================================ */
+function exportCSV() {
+  const cat = document.getElementById('listCatFilter').value;
+  let list = getAllHolidays();
+  if (cat !== 'all') list = list.filter(h => h.cat === cat);
+  list.sort((a,b) => a.date.localeCompare(b.date));
+
+  const headers = ['Name','Date','Category','State','Description'];
+  const rows = list.map(h => [
+    `"${h.name}"`,
+    h.date,
+    catLabel(h.cat),
+    h.state || 'All India',
+    `"${(h.desc||'').replace(/"/g,'""')}"`
+  ].join(','));
+
+  const csv = [headers.join(','), ...rows].join('\n');
+  const blob = new Blob([csv], {type:'text/csv'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a'); a.href = url;
+  a.download = 'india-telangana-holidays-2025.csv'; a.click();
+  URL.revokeObjectURL(url);
+  toast('CSV downloaded','success');
+}
+
+function exportPDF() {
+  const cat = document.getElementById('listCatFilter').value;
+  let list = getAllHolidays();
+  if (cat !== 'all') list = list.filter(h => h.cat === cat);
+  list.sort((a,b) => a.date.localeCompare(b.date));
+
+  const rows = list.map((h,i) => `
+    <tr style="border-bottom:1px solid #eee">
+      <td style="padding:8px 12px;color:#999;font-size:12px">${i+1}</td>
+      <td style="padding:8px 12px;font-weight:500">${h.name}</td>
+      <td style="padding:8px 12px;font-size:12px">${formatDate(parseDate(h.date))}</td>
+      <td style="padding:8px 12px;font-size:12px">${catLabel(h.cat)}</td>
+      <td style="padding:8px 12px;font-size:12px">${h.state||'All India'}</td>
+    </tr>`).join('');
+
+  const win = window.open('','_blank');
+  win.document.write(`
+    <html><head><title>India & Telangana Holidays 2025</title>
+    <style>body{font-family:sans-serif;padding:32px;color:#111}h1{font-size:22px;margin-bottom:4px}p{color:#666;font-size:13px;margin-bottom:24px}table{width:100%;border-collapse:collapse}th{text-align:left;padding:10px 12px;background:#f5f4f0;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#666}</style>
+    </head><body>
+    <h1>🇮🇳 India & Telangana Holidays 2025</h1>
+    <p>Total: ${list.length} holidays · Generated ${new Date().toLocaleDateString('en-IN')}</p>
+    <table><thead><tr><th>#</th><th>Holiday</th><th>Date</th><th>Category</th><th>State</th></tr></thead>
+    <tbody>${rows}</tbody></table>
+    </body></html>`);
+  win.document.close();
+  setTimeout(() => win.print(), 400);
+  toast('PDF print dialog opened','info');
+}
+
+/* ============================================================
+   THEME
+   ============================================================ */
+function toggleTheme() {
+  const html = document.documentElement;
+  const isDark = html.getAttribute('data-theme') === 'dark';
+  html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+  document.getElementById('themeIcon').className = isDark ? 'fa fa-moon' : 'fa fa-sun';
+  localStorage.setItem('theme', isDark ? 'light' : 'dark');
+}
+(function loadTheme() {
+  const saved = localStorage.getItem('theme');
+  if (saved) {
+    document.documentElement.setAttribute('data-theme', saved);
+    document.getElementById('themeIcon').className = saved === 'dark' ? 'fa fa-sun' : 'fa fa-moon';
+  }
+})();
+
+/* ============================================================
+   TOAST
+   ============================================================ */
+function toast(msg, type='info') {
+  const icons = {success:'fa-check-circle',error:'fa-circle-xmark',info:'fa-circle-info'};
+  const t = document.createElement('div');
+  t.className = `toast ${type}`;
+  t.innerHTML = `<i class="fa ${icons[type]||'fa-circle-info'}" style="color:${type==='success'?'var(--green)':type==='error'?'var(--red)':'var(--blue)'}"></i>${msg}`;
+  document.getElementById('toast-container').appendChild(t);
+  setTimeout(() => t.remove(), 3000);
+}
+
+/* ============================================================
+   SCROLL TO TOP
+   ============================================================ */
+document.getElementById('main').addEventListener('scroll', function() {
+  const btn = document.getElementById('scrollTop');
+  if (this.scrollTop > 200) btn.classList.add('show');
+  else btn.classList.remove('show');
+});
+
+/* ============================================================
+   INIT
+   ============================================================ */
+renderDashboard();
+// Sync year selector
+const calYrSel = document.getElementById('calYearSelect');
+if (calYrSel) calYrSel.value = state.calYear;
+// Close modal on overlay click
+document.querySelectorAll('.modal-overlay').forEach(ov => {
+  ov.addEventListener('click', e => { if(e.target===ov) ov.classList.remove('open'); });
+});
+</script>
+</body>
+</html>
