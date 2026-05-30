@@ -1295,6 +1295,363 @@ ul { list-style: none; }
   cursor: pointer; font-size: 14px; color: var(--text2);
 }
 @media(max-width:768px) { .mob-menu-btn { display: flex; } }
+
+/* ── Mobile Calendar Controls ─────────────────────── */
+.cal-mobile-header {
+  display: none;
+}
+@media (max-width: 768px) {
+  .cal-mobile-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    background: var(--surface);
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,.07);
+    margin-bottom: 12px;
+  }
+  .cal-mobile-top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface2);
+  }
+  .cal-mobile-view-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .cal-mobile-view-row::-webkit-scrollbar { display: none; }
+  .cal-mobile-filter-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 12px 10px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .cal-mobile-filter-row::-webkit-scrollbar { display: none; }
+  .cal-mobile-filter-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: var(--text3);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+}
+
+/* ============================================================
+   MOBILE ENHANCEMENTS
+   ============================================================ */
+
+/* ── Bottom Nav Bar ─────────────────────────────────── */
+#mobile-nav {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  height: 60px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  z-index: 200;
+  padding: 0 4px;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+#mobile-nav ul {
+  display: flex;
+  height: 100%;
+  align-items: stretch;
+}
+#mobile-nav li {
+  flex: 1;
+  display: flex;
+}
+.mob-nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  cursor: pointer;
+  color: var(--text3);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .03em;
+  border-radius: var(--radius-sm);
+  transition: color .15s;
+  -webkit-tap-highlight-color: transparent;
+  padding: 6px 4px;
+}
+.mob-nav-item i { font-size: 18px; transition: color .15s; }
+.mob-nav-item.active { color: var(--accent); }
+.mob-nav-item.active i { color: var(--accent); }
+
+/* ── Sidebar Overlay ─────────────────────────────────── */
+#sidebar-overlay {
+  display: none;
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.35);
+  z-index: 99;
+  opacity: 0;
+  transition: opacity .25s;
+}
+#sidebar-overlay.show { opacity: 1; }
+
+@media (max-width: 768px) {
+  /* Show bottom nav, hide hamburger, elevate sidebar */
+  #mobile-nav { display: block; }
+  #sidebar-overlay { display: block; pointer-events: none; }
+  #sidebar-overlay.show { pointer-events: all; }
+  #sidebar { z-index: 300; top: 0; }
+
+  /* Account for bottom nav + safe area */
+  #main { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+
+  /* Hide hamburger – bottom nav handles navigation */
+  .mob-menu-btn { display: none !important; }
+
+  /* Topbar – compact on mobile */
+  .topbar {
+    padding: 10px 14px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .topbar-title { font-size: 15px; flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* Search takes full row on mobile */
+  .search-wrap {
+    order: 3;
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  /* Hide clock & add holiday btn from topbar on tiny screens */
+  .clock { display: none; }
+  .topbar .manual-holiday-btn { display: none; }
+
+  /* ── Dashboard ── */
+  .page-content { padding: 12px; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 16px; }
+  .stat-card { padding: 14px; }
+  .stat-num { font-size: 22px; }
+  .two-col { grid-template-columns: 1fr; gap: 14px; }
+
+  /* ── Calendar Page ── */
+  #page-calendar .page-content { padding: 10px 10px 16px; }
+
+  /* Hide the desktop inline filter+controls row */
+  #page-calendar > .page-content > div:first-child {
+    display: none !important;
+  }
+  #calDesktopControls { display: none !important; }
+
+  /* Show the mobile header (injected by JS) */
+  .cal-mobile-header { display: flex !important; }
+
+  /* Calendar wrapper: full-width, no side panel */
+  .ac-wrapper {
+    grid-template-columns: 1fr !important;
+    border-radius: 14px;
+    min-height: unset;
+    box-shadow: 0 4px 20px rgba(0,0,0,.10);
+  }
+  .ac-right { display: none !important; }
+  .ac-left { border-right: none !important; }
+
+  /* Calendar header */
+  .ac-header {
+    padding: 10px 14px;
+    border-radius: 0;
+  }
+  .ac-title { font-size: 13px; }
+  .ac-event-count { font-size: 11px; padding: 3px 10px; }
+
+  /* Month nav row */
+  .ac-nav { padding: 10px 12px 8px; gap: 6px; }
+  .ac-month-label { font-size: 15px; }
+  .ac-nav-btn { width: 30px; height: 30px; }
+  .ac-today-pill { font-size: 10px; padding: 4px 11px; }
+
+  /* Legend strip: scrollable */
+  .ac-legend {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 10px;
+    padding: 8px 12px;
+  }
+  .ac-legend::-webkit-scrollbar { display: none; }
+  .ac-legend-item { white-space: nowrap; flex-shrink: 0; }
+
+  /* Grid wrap */
+  .ac-grid-wrap { padding: 8px 6px 10px; }
+
+  /* Weekday headers */
+  .ac-wd { font-size: 9px; padding: 3px 0; letter-spacing: .04em; }
+
+  /* Calendar cells */
+  .ac-days { gap: 2px; }
+  .ac-cell {
+    min-height: 62px;
+    padding: 5px 3px 4px;
+    border-radius: 8px;
+    border-width: 1px;
+  }
+  .ac-cell:hover { transform: none; } /* disable hover lift on touch */
+  .ac-cell-day {
+    width: 22px; height: 22px;
+    font-size: 11px;
+    margin-bottom: 3px;
+  }
+
+  /* Event pills on mobile: one visible, dot for rest */
+  .ac-cell-events { gap: 1px; }
+  .ac-evt {
+    font-size: 7.5px;
+    padding: 1px 4px 1px 6px;
+    border-left-width: 2px;
+    border-radius: 3px;
+  }
+  .ac-evt-more {
+    font-size: 8px;
+    padding: 1px 4px;
+    border-radius: 3px;
+  }
+
+  /* Touch-friendly tap area */
+  .ac-cell { min-height: 60px; }
+
+  /* Week view */
+  .week-header, .week-events-row { grid-template-columns: repeat(7, 1fr); }
+  .wdh-name { font-size: 8.5px; }
+  .wdh-date { font-size: 14px; }
+  .week-day-cell { padding: 4px 3px; min-height: 70px; }
+  .cell-event { font-size: 9px; padding: 2px 4px; }
+
+  /* Year view: 2 cols */
+  .year-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .mini-cal-header { font-size: 12px; }
+
+  /* ── Holidays List ── */
+  .holiday-table { border-radius: var(--radius); overflow: hidden; }
+  .ht-head { display: none; }
+  .ht-row {
+    grid-template-columns: 1fr auto !important;
+    grid-template-rows: auto auto;
+    padding: 12px 14px;
+    gap: 4px 10px;
+  }
+  .ht-num { display: none; }
+  .ht-name { grid-column: 1; grid-row: 1; font-size: 13px; }
+  .ht-date { grid-column: 1; grid-row: 2; font-size: 11px; }
+  .ht-cat { grid-column: 2; grid-row: 1 / span 2; align-self: center; justify-self: end; }
+  .ht-actions { display: none; }
+
+  /* List controls: scroll horizontally */
+  .list-controls { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 6px; scrollbar-width: none; }
+  .list-controls::-webkit-scrollbar { display: none; }
+  .list-controls select { flex-shrink: 0; font-size: 12px; padding: 7px 10px; }
+
+  /* Export bar */
+  .export-bar { gap: 6px; }
+  .export-btn { font-size: 11px; padding: 5px 10px; }
+
+  /* ── Stats ── */
+  .bar-label { width: 80px; font-size: 11px; }
+  .month-heat { grid-template-columns: repeat(6, 1fr); gap: 6px; }
+
+  /* ── Modals ── */
+  .modal {
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: 92vh;
+    border-radius: 16px 16px 0 0;
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    transform: translateY(20px) scale(1) !important;
+  }
+  .modal-overlay { align-items: flex-end; }
+  .modal-overlay.open .modal { transform: translateY(0) scale(1) !important; }
+
+  /* ── Toast ── */
+  #toast-container { bottom: calc(70px + env(safe-area-inset-bottom)); right: 12px; left: 12px; }
+  .toast { min-width: 0; width: 100%; font-size: 12px; }
+
+  /* ── Scroll to top ── */
+  #scrollTop { bottom: calc(70px + env(safe-area-inset-bottom)); }
+
+  /* ── Section cards ── */
+  .section-card { border-radius: var(--radius); }
+  .section-body { padding: 12px 14px; }
+
+  /* ── Admin grid ── */
+  .admin-grid { grid-template-columns: 1fr; }
+
+  /* ── Form rows ── */
+  .form-row { grid-template-columns: 1fr; }
+}
+
+/* Extra small – phones under 375px */
+@media (max-width: 375px) {
+  .stats-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .year-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .ac-cell { min-height: 50px; }
+  .ac-evt { display: none; }
+  .ac-cell::after {
+    content: '';
+  }
+}
+
+/* ── Mobile Day Panel (replaces hidden .ac-right) ─── */
+#mobileDayPanel {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-radius: 16px 16px 0 0;
+  z-index: 400;
+  max-height: 60vh;
+  overflow-y: auto;
+  transform: translateY(100%);
+  transition: transform .28s cubic-bezier(.4,0,.2,1);
+  box-shadow: 0 -4px 24px rgba(0,0,0,.12);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+#mobileDayPanel.open { transform: translateY(0); }
+#mobileDayPanelHandle {
+  width: 36px; height: 4px;
+  background: var(--border);
+  border-radius: 2px;
+  margin: 10px auto 0;
+}
+#mobileDayPanelContent { padding: 14px 16px 20px; }
+#mobileDayPanelOverlay {
+  display: none;
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.25);
+  z-index: 399;
+  opacity: 0;
+  transition: opacity .28s;
+}
+#mobileDayPanelOverlay.show { opacity: 1; }
+@media (max-width: 768px) {
+  #mobileDayPanel { display: block; }
+  #mobileDayPanelOverlay { display: block; pointer-events: none; }
+  #mobileDayPanelOverlay.show { pointer-events: all; }
+}
 </style>
 </head>
 <body>
@@ -1388,7 +1745,50 @@ ul { list-style: none; }
     <!-- CALENDAR PAGE -->
     <div class="page" id="page-calendar">
       <div class="page-content" style="padding:20px">
-        <div style="margin-bottom:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+
+        <!-- ── Mobile-only calendar header (shown on ≤768px) ── -->
+        <div class="cal-mobile-header" id="calMobileHeader">
+          <!-- Top row: month nav + today -->
+          <div class="cal-mobile-top-row">
+            <div style="display:flex;align-items:center;gap:8px">
+              <button class="ac-nav-btn" onclick="prevMonthCal()" style="width:30px;height:30px;border-radius:8px;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--text2);cursor:pointer"><i class="fa fa-chevron-left"></i></button>
+              <span id="calMobileMonthLabel" style="font-size:15px;font-weight:700;color:var(--text);letter-spacing:-.01em;min-width:140px;text-align:center"></span>
+              <button class="ac-nav-btn" onclick="nextMonthCal()" style="width:30px;height:30px;border-radius:8px;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--text2);cursor:pointer"><i class="fa fa-chevron-right"></i></button>
+            </div>
+            <div style="display:flex;align-items:center;gap:6px">
+              <select id="calMobileYearSelect" onchange="state.calYear=+this.value;renderCalendar()" style="padding:5px 8px;border-radius:8px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font-size:12px;font-weight:600;cursor:pointer;outline:none">
+                <option value="2025">2025</option>
+                <option value="2026">2026</option>
+                <option value="2027">2027</option>
+              </select>
+              <button onclick="goToToday()" style="background:linear-gradient(135deg,#2c5f8a,#3a7bd5);color:#fff;border:none;font-size:11px;font-weight:600;padding:5px 12px;border-radius:100px;cursor:pointer;box-shadow:0 2px 8px rgba(44,95,138,.35)">Today</button>
+            </div>
+          </div>
+          <!-- View tabs row -->
+          <div class="cal-mobile-view-row">
+            <span style="font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text3);white-space:nowrap;flex-shrink:0;padding-right:2px">View:</span>
+            <button class="view-tab active" id="mobViewMonth" onclick="setView('month',this);syncMobViewTabs('month')" style="flex-shrink:0;padding:5px 14px;border-radius:100px;font-size:12px">Month</button>
+            <button class="view-tab" id="mobViewWeek" onclick="setView('week',this);syncMobViewTabs('week')" style="flex-shrink:0;padding:5px 14px;border-radius:100px;font-size:12px">Week</button>
+            <button class="view-tab" id="mobViewYear" onclick="setView('year',this);syncMobViewTabs('year')" style="flex-shrink:0;padding:5px 14px;border-radius:100px;font-size:12px">Year</button>
+            <div style="margin-left:auto;flex-shrink:0">
+              <button class="manual-holiday-btn" onclick="openImportHoliday()" style="padding:5px 11px;font-size:11px;white-space:nowrap"><i class="fa fa-file-import"></i>Import</button>
+            </div>
+          </div>
+          <!-- Filter row -->
+          <div class="cal-mobile-filter-row">
+            <span class="cal-mobile-filter-label">Filter:</span>
+            <button class="filter-btn active" onclick="setCalFilter('all',this)" style="flex-shrink:0;padding:4px 12px;font-size:11px;border-radius:100px">All</button>
+            <button class="filter-btn" onclick="setCalFilter('national',this)" style="flex-shrink:0;padding:4px 12px;font-size:11px;border-radius:100px">🇮🇳 National</button>
+            <button class="filter-btn" onclick="setCalFilter('telangana',this)" style="flex-shrink:0;padding:4px 12px;font-size:11px;border-radius:100px">📍 Telangana</button>
+            <button class="filter-btn" onclick="setCalFilter('festival',this)" style="flex-shrink:0;padding:4px 12px;font-size:11px;border-radius:100px">🎉 Festivals</button>
+            <button class="filter-btn" onclick="setCalFilter('telugu',this)" style="flex-shrink:0;padding:4px 12px;font-size:11px;border-radius:100px">Telugu</button>
+            <button class="filter-btn" onclick="setCalFilter('event',this)" style="flex-shrink:0;padding:4px 12px;font-size:11px;border-radius:100px">Events</button>
+            <button class="filter-btn" onclick="setCalFilter('manual',this)" style="flex-shrink:0;padding:4px 12px;font-size:11px;border-radius:100px">Manual</button>
+          </div>
+        </div>
+
+        <!-- ── Desktop controls row (hidden on mobile) ── -->
+        <div id="calDesktopControls" style="margin-bottom:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center">
           <div style="font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--text3);margin-right:4px">Filter:</div>
           <button class="filter-btn active" onclick="setCalFilter('all',this)">All</button>
           <button class="filter-btn" onclick="setCalFilter('national',this)">National</button>
@@ -1666,6 +2066,27 @@ ul { list-style: none; }
 
 <!-- Scroll To Top -->
 <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fa fa-arrow-up"></i></button>
+
+<!-- MOBILE: Sidebar overlay -->
+<div id="sidebar-overlay" onclick="closeSidebar()"></div>
+
+<!-- MOBILE: Bottom Navigation -->
+<nav id="mobile-nav" aria-label="Mobile Navigation">
+  <ul>
+    <li><div class="mob-nav-item active" id="mobnav-dashboard" onclick="mobNavGo('dashboard')"><i class="fa fa-gauge"></i><span>Home</span></div></li>
+    <li><div class="mob-nav-item" id="mobnav-calendar" onclick="mobNavGo('calendar')"><i class="fa fa-calendar-days"></i><span>Calendar</span></div></li>
+    <li><div class="mob-nav-item" id="mobnav-holidays" onclick="mobNavGo('holidays')"><i class="fa fa-list"></i><span>Holidays</span></div></li>
+    <li><div class="mob-nav-item" id="mobnav-stats" onclick="mobNavGo('stats')"><i class="fa fa-chart-bar"></i><span>Stats</span></div></li>
+    <li><div class="mob-nav-item" id="mobnav-add" onclick="openManualHoliday()"><i class="fa fa-calendar-plus"></i><span>Add</span></div></li>
+  </ul>
+</nav>
+
+<!-- MOBILE: Day detail bottom sheet -->
+<div id="mobileDayPanelOverlay" onclick="closeMobileDayPanel()"></div>
+<div id="mobileDayPanel" role="dialog" aria-modal="true">
+  <div id="mobileDayPanelHandle"></div>
+  <div id="mobileDayPanelContent"></div>
+</div>
 
 <script>
 /* ============================================================
@@ -3119,6 +3540,192 @@ if (calYrSel) calYrSel.value = state.calYear;
 document.querySelectorAll('.modal-overlay').forEach(ov => {
   ov.addEventListener('click', e => { if(e.target===ov) ov.classList.remove('open'); });
 });
+
+/* ============================================================
+   MOBILE ENHANCEMENTS
+   ============================================================ */
+
+/* ── Sidebar helpers ── */
+function closeSidebar() {
+  const s = document.getElementById('sidebar');
+  const ov = document.getElementById('sidebar-overlay');
+  s.classList.remove('open');
+  ov.classList.remove('show');
+}
+
+// Patch hamburger to also show overlay
+(function patchHamburger() {
+  const btn = document.querySelector('.mob-menu-btn');
+  if (!btn) return;
+  btn.addEventListener('click', () => {
+    const s = document.getElementById('sidebar');
+    const ov = document.getElementById('sidebar-overlay');
+    s.classList.toggle('open');
+    ov.classList.toggle('show', s.classList.contains('open'));
+  });
+})();
+
+/* ── Bottom nav navigation ── */
+function mobNavGo(page) {
+  // Update active state
+  document.querySelectorAll('.mob-nav-item').forEach(el => el.classList.remove('active'));
+  const active = document.getElementById('mobnav-' + page);
+  if (active) active.classList.add('active');
+
+  // Navigate
+  const navItem = document.querySelector(`.nav-item[onclick*="'${page}'"]`);
+  showPage(page, navItem || document.querySelectorAll('.nav-item')[0]);
+}
+
+// Keep bottom nav in sync with sidebar nav
+const _origShowPage = showPage;
+window.showPage = function(page, el) {
+  _origShowPage(page, el);
+  // Sync bottom nav active
+  document.querySelectorAll('.mob-nav-item').forEach(n => n.classList.remove('active'));
+  const match = document.getElementById('mobnav-' + page);
+  if (match) match.classList.add('active');
+  // Close sidebar if open on mobile
+  closeSidebar();
+};
+
+/* ── Mobile day-detail bottom sheet ── */
+function openMobileDayPanel(dateStr, events) {
+  if (window.innerWidth > 768) return; // Only on mobile
+  const panel = document.getElementById('mobileDayPanel');
+  const overlay = document.getElementById('mobileDayPanelOverlay');
+  const content = document.getElementById('mobileDayPanelContent');
+
+  if (!events || events.length === 0) {
+    content.innerHTML = `
+      <div style="padding:20px 0;text-align:center;color:var(--text3)">
+        <i class="fa fa-calendar-xmark" style="font-size:28px;opacity:.3;display:block;margin-bottom:8px"></i>
+        <div style="font-size:14px;font-weight:500">No holidays</div>
+        <div style="font-size:12px;margin-top:4px">${dateStr}</div>
+      </div>`;
+  } else {
+    const catColors = {national:'#e53935',festival:'#43a047',telangana:'#f57c00',event:'#1e88e5',bank:'#f9a825',admin:'#8e24aa',telugu:'#00897b',manual:'#8e24aa'};
+    content.innerHTML = `
+      <div style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text3);margin-bottom:12px">${dateStr}</div>
+      ${events.map(h => `
+        <div onclick="showEventModal('${h.id||h.name}')" style="display:flex;align-items:flex-start;gap:10px;padding:10px;border-radius:10px;margin-bottom:8px;background:var(--surface2);cursor:pointer;border:1px solid var(--border)">
+          <div style="width:4px;border-radius:4px;align-self:stretch;min-height:36px;background:${catColors[h.cat]||'#999'}"></div>
+          <div style="flex:1;min-width:0">
+            <div style="font-size:13px;font-weight:600;margin-bottom:3px">${h.name}</div>
+            <span class="cat-pill ${h.cat}">${catLabel(h.cat)}</span>
+          </div>
+          <i class="fa fa-chevron-right" style="color:var(--text3);font-size:11px;margin-top:4px"></i>
+        </div>`).join('')}`;
+  }
+
+  panel.classList.add('open');
+  overlay.classList.add('show');
+}
+
+function closeMobileDayPanel() {
+  document.getElementById('mobileDayPanel').classList.remove('open');
+  document.getElementById('mobileDayPanelOverlay').classList.remove('show');
+}
+
+// Swipe-down to close the day panel
+(function initDayPanelSwipe() {
+  const panel = document.getElementById('mobileDayPanel');
+  let startY = 0, isDragging = false;
+  panel.addEventListener('touchstart', e => { startY = e.touches[0].clientY; isDragging = true; }, {passive:true});
+  panel.addEventListener('touchmove', e => {
+    if (!isDragging) return;
+    const dy = e.touches[0].clientY - startY;
+    if (dy > 0) panel.style.transform = `translateY(${dy}px)`;
+  }, {passive:true});
+  panel.addEventListener('touchend', e => {
+    const dy = e.changedTouches[0].clientY - startY;
+    panel.style.transform = '';
+    if (dy > 80) closeMobileDayPanel();
+    isDragging = false;
+  });
+})();
+
+/* ── Patch calendar cell click to open mobile bottom sheet ── */
+// We hook into the existing ac-cell click rendering by overriding showDayPanel
+const _origShowDayPanel = typeof showDayPanel === 'function' ? showDayPanel : null;
+if (_origShowDayPanel) {
+  window.showDayPanel = function(dateStr, events) {
+    if (window.innerWidth <= 768) {
+      openMobileDayPanel(dateStr, events);
+    } else {
+      _origShowDayPanel(dateStr, events);
+    }
+  };
+}
+
+/* ── Touch-friendly: prevent 300ms tap delay ── */
+document.addEventListener('touchstart', function(){}, {passive: true});
+
+/* ── Mobile calendar nav helpers ── */
+function prevMonthCal() {
+  state.calMonth--;
+  if (state.calMonth < 0) { state.calMonth = 11; state.calYear--; }
+  renderCalendar();
+  syncMobileMonthLabel();
+}
+function nextMonthCal() {
+  state.calMonth++;
+  if (state.calMonth > 11) { state.calMonth = 0; state.calYear++; }
+  renderCalendar();
+  syncMobileMonthLabel();
+}
+function goToToday() {
+  const t = new Date();
+  state.calMonth = t.getMonth();
+  state.calYear = t.getFullYear();
+  renderCalendar();
+  syncMobileMonthLabel();
+}
+function syncMobileMonthLabel() {
+  const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const lbl = document.getElementById('calMobileMonthLabel');
+  if (lbl) lbl.textContent = months[state.calMonth] + ' ' + state.calYear;
+  const sel = document.getElementById('calMobileYearSelect');
+  if (sel) sel.value = state.calYear;
+}
+function syncMobViewTabs(view) {
+  ['month','week','year'].forEach(v => {
+    const el = document.getElementById('mobView' + v.charAt(0).toUpperCase() + v.slice(1));
+    if (el) el.classList.toggle('active', v === view);
+  });
+}
+
+// Patch renderCalendar to also update mobile label
+const _origRenderCalendar = typeof renderCalendar === 'function' ? renderCalendar : null;
+if (_origRenderCalendar) {
+  window.renderCalendar = function() {
+    _origRenderCalendar();
+    syncMobileMonthLabel();
+  };
+}
+// Init mobile label on load
+setTimeout(syncMobileMonthLabel, 0);
+
+/* ── Swipe left/right on calendar to navigate months ── */
+(function initCalSwipe() {
+  const main = document.getElementById('main');
+  let touchStartX = 0, touchStartY = 0;
+  main.addEventListener('touchstart', e => {
+    touchStartX = e.touches[0].clientX;
+    touchStartY = e.touches[0].clientY;
+  }, {passive: true});
+  main.addEventListener('touchend', e => {
+    if (state.currentPage !== 'calendar' || state.calView !== 'month') return;
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    const dy = e.changedTouches[0].clientY - touchStartY;
+    if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 60) {
+      if (dx < 0) { state.calMonth++; if(state.calMonth>11){state.calMonth=0;state.calYear++;} }
+      else        { state.calMonth--; if(state.calMonth<0){state.calMonth=11;state.calYear--;} }
+      renderCalendar();
+      if (typeof syncMobileMonthLabel === 'function') syncMobileMonthLabel();
+    }
+  });
+})();
 </script>
 </body>
 </html>
